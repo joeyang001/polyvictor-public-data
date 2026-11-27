@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-20T01:10:02.774Z",
+  "generated_at": "2026-11-27T20:00:06.246Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "38cff7b1-d9d1-4815-815d-085ece5d90dc",
-      "ts": "2026-11-20T01:09:11+00:00",
-      "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+      "id": "b0d4076e-b3fe-4eb4-97c6-f0ca69fb6a31",
+      "ts": "2026-11-27T19:58:29+00:00",
+      "address": "0xfed8ff0b541ce9a66d632aedebe81bdd1b2c4388",
       "side": "buy",
-      "outcome_index": 1,
-      "outcome_label": "Colts",
-      "price": 0.55,
-      "shares": 478974.88,
-      "usd_value": 263436.184,
-      "price_shift_pp": 0.00000168024435476255,
+      "outcome_index": 0,
+      "outcome_label": "Broncos",
+      "price": 0.7,
+      "shares": 507841.18,
+      "usd_value": 355488.826,
+      "price_shift_pp": 0,
       "alert_reason": "size",
-      "market_id": "6639485",
-      "condition_id": "6639485",
-      "token_id": "91155868616471111608486812742977305368841002313691176912852593533729066959657",
-      "question": "Spread: Texans (-13.5)",
-      "link": "https://polyvictor.com/markets/6639485"
+      "market_id": "6783355",
+      "condition_id": "6783355",
+      "token_id": "42864827561983521910481151530615174857809921277305366787672944862556307420923",
+      "question": "Broncos vs. Steelers",
+      "link": "https://polyvictor.com/markets/6783355"
     }
   ]
 }
