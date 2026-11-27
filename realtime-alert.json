@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-27T20:00:06.246Z",
+  "generated_at": "2026-11-27T20:52:02.390Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "b0d4076e-b3fe-4eb4-97c6-f0ca69fb6a31",
-      "ts": "2026-11-27T19:58:29+00:00",
-      "address": "0xfed8ff0b541ce9a66d632aedebe81bdd1b2c4388",
+      "id": "dac14685-d424-4ad2-b556-0f0ac91be127",
+      "ts": "2026-11-27T20:50:41+00:00",
+      "address": "0x6a88c5ecd262e2c42e78bad8e6db7ab3c4e4b859",
       "side": "buy",
       "outcome_index": 0,
-      "outcome_label": "Broncos",
-      "price": 0.7,
-      "shares": 507841.18,
-      "usd_value": 355488.826,
+      "outcome_label": "YES",
+      "price": 0.999,
+      "shares": 500000,
+      "usd_value": 499500,
       "price_shift_pp": 0,
       "alert_reason": "size",
-      "market_id": "6783355",
-      "condition_id": "6783355",
-      "token_id": "42864827561983521910481151530615174857809921277305366787672944862556307420923",
-      "question": "Broncos vs. Steelers",
-      "link": "https://polyvictor.com/markets/6783355"
+      "market_id": null,
+      "condition_id": "",
+      "token_id": "38509242154316422511728167605080887638192845912121524721292035071752402290779",
+      "question": null,
+      "link": "https://polyvictor.com/whales"
     }
   ]
 }
