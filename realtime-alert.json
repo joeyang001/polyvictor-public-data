@@ -1,44 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-28T08:54:11.500Z",
+  "generated_at": "2026-11-28T10:16:01.984Z",
   "window_minutes": 30,
-  "count": 2,
+  "count": 1,
   "alerts": [
     {
-      "id": "c747b8d1-743b-4f81-97f1-a91d645024d2",
-      "ts": "2026-11-28T08:52:13+00:00",
+      "id": "8db0219c-62b8-4ef0-8866-e05797ec2a9f",
+      "ts": "2026-11-28T10:15:53+00:00",
       "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-      "side": "buy",
+      "side": "sell",
       "outcome_index": 0,
-      "outcome_label": "YES",
-      "price": 0.5799999999979427,
-      "shares": 77771.391552,
-      "usd_value": 45107.407100000004,
-      "price_shift_pp": 3.000004399794798,
-      "alert_reason": "shift",
-      "market_id": null,
-      "condition_id": "0x09fe16b722554f2582d5ea6043c4156c722496fe632b96466c5ef200bd894408",
-      "token_id": "15206137022853858174041437280794283210578497078101182111513525392214337882144",
-      "question": null,
-      "link": "https://polyvictor.com/whales"
-    },
-    {
-      "id": "760149bf-2826-4b7d-833e-245ebab9f336",
-      "ts": "2026-11-28T08:52:13+00:00",
-      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-      "side": "buy",
-      "outcome_index": 0,
-      "outcome_label": "YES",
-      "price": 0.5647342451916427,
-      "shares": 769626.15,
-      "usd_value": 434634.2429,
-      "price_shift_pp": -1.5265754806299991,
+      "outcome_label": "G2",
+      "price": 0.999,
+      "shares": 1553456.87,
+      "usd_value": 1551903.41313,
+      "price_shift_pp": 0,
       "alert_reason": "size",
-      "market_id": null,
-      "condition_id": "0x09fe16b722554f2582d5ea6043c4156c722496fe632b96466c5ef200bd894408",
+      "market_id": "7415267",
+      "condition_id": "7415267",
       "token_id": "15206137022853858174041437280794283210578497078101182111513525392214337882144",
-      "question": null,
-      "link": "https://polyvictor.com/whales"
+      "question": "Counter-Strike: G2 vs NIP (BO1) - PGL Major Singapore Stage 2",
+      "link": "https://polyvictor.com/markets/7415267"
     }
   ]
 }
