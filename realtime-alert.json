@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-28T17:26:01.370Z",
+  "generated_at": "2026-11-28T20:48:02.183Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "2a247520-908d-4f02-87cd-7e386f63db35",
-      "ts": "2026-11-28T17:25:01+00:00",
-      "address": "0x12bb1f6b17ea7d173b7605944c217ab7e11919c5",
+      "id": "75e77568-56dd-41af-8b8b-be2b26a955a9",
+      "ts": "2026-11-28T20:47:38+00:00",
+      "address": "0x9e3ae3f398205723ae2fafbe7522a5de2edbe974",
       "side": "buy",
       "outcome_index": 1,
-      "outcome_label": "No",
-      "price": 0.504,
-      "shares": 500000,
-      "usd_value": 252000,
-      "price_shift_pp": 0,
-      "alert_reason": "size",
-      "market_id": "1393324",
-      "condition_id": "1393324",
-      "token_id": "10127954609132392083705707240208084573872164908801954773912779163086022872767",
-      "question": "Predict.fun FDV above $1B one day after launch?",
-      "link": "https://polyvictor.com/markets/1393324"
+      "outcome_label": "Under",
+      "price": 0.9889069433333333,
+      "shares": 30000,
+      "usd_value": 29667.2083,
+      "price_shift_pp": 5.8906943333333235,
+      "alert_reason": "shift",
+      "market_id": "7206887",
+      "condition_id": "7206887",
+      "token_id": "67471135120792920182253332792224137776857012598194113020776392921461785986230",
+      "question": "Real Madrid CF vs. Deportivo Alavés: 1st Half O/U 1.5",
+      "link": "https://polyvictor.com/markets/7206887"
     }
   ]
 }
