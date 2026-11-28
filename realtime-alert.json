@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-27T21:26:02.385Z",
+  "generated_at": "2026-11-28T03:06:01.941Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "126ace50-52c4-455c-a1e0-f35ac07f4999",
-      "ts": "2026-11-27T21:25:07+00:00",
-      "address": "0x88a6c8e00c4752a8c70d24025fa781fa046a7e77",
+      "id": "b90b8c2e-655e-4bd7-bb09-7920ff56da00",
+      "ts": "2026-11-28T03:05:09+00:00",
+      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
       "side": "buy",
-      "outcome_index": 1,
-      "outcome_label": "Steelers",
-      "price": 0.8898696903993503,
-      "shares": 499683.06,
-      "usd_value": 444652.80989999993,
-      "price_shift_pp": 1.986969039935027,
-      "alert_reason": "size",
-      "market_id": "6783355",
-      "condition_id": "6783355",
-      "token_id": "25928607590139629031876149478210019127952627484160641506797579725613292362156",
-      "question": "Broncos vs. Steelers",
-      "link": "https://polyvictor.com/markets/6783355"
+      "outcome_index": 0,
+      "outcome_label": "Lakers",
+      "price": 0.5954700009194293,
+      "shares": 75916.66,
+      "usd_value": 45206.0936,
+      "price_shift_pp": 4.138455607103387,
+      "alert_reason": "shift",
+      "market_id": "7008996",
+      "condition_id": "7008996",
+      "token_id": "56053767261840226801119714468995730732149857655455702030372767578380004392814",
+      "question": "Lakers vs. Spurs",
+      "link": "https://polyvictor.com/markets/7008996"
     }
   ]
 }
