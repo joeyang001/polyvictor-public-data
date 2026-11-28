@@ -1,26 +1,44 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-28T03:06:01.941Z",
+  "generated_at": "2026-11-28T08:54:11.500Z",
   "window_minutes": 30,
-  "count": 1,
+  "count": 2,
   "alerts": [
     {
-      "id": "b90b8c2e-655e-4bd7-bb09-7920ff56da00",
-      "ts": "2026-11-28T03:05:09+00:00",
+      "id": "c747b8d1-743b-4f81-97f1-a91d645024d2",
+      "ts": "2026-11-28T08:52:13+00:00",
       "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
       "side": "buy",
       "outcome_index": 0,
-      "outcome_label": "Lakers",
-      "price": 0.5954700009194293,
-      "shares": 75916.66,
-      "usd_value": 45206.0936,
-      "price_shift_pp": 4.138455607103387,
+      "outcome_label": "YES",
+      "price": 0.5799999999979427,
+      "shares": 77771.391552,
+      "usd_value": 45107.407100000004,
+      "price_shift_pp": 3.000004399794798,
       "alert_reason": "shift",
-      "market_id": "7008996",
-      "condition_id": "7008996",
-      "token_id": "56053767261840226801119714468995730732149857655455702030372767578380004392814",
-      "question": "Lakers vs. Spurs",
-      "link": "https://polyvictor.com/markets/7008996"
+      "market_id": null,
+      "condition_id": "0x09fe16b722554f2582d5ea6043c4156c722496fe632b96466c5ef200bd894408",
+      "token_id": "15206137022853858174041437280794283210578497078101182111513525392214337882144",
+      "question": null,
+      "link": "https://polyvictor.com/whales"
+    },
+    {
+      "id": "760149bf-2826-4b7d-833e-245ebab9f336",
+      "ts": "2026-11-28T08:52:13+00:00",
+      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+      "side": "buy",
+      "outcome_index": 0,
+      "outcome_label": "YES",
+      "price": 0.5647342451916427,
+      "shares": 769626.15,
+      "usd_value": 434634.2429,
+      "price_shift_pp": -1.5265754806299991,
+      "alert_reason": "size",
+      "market_id": null,
+      "condition_id": "0x09fe16b722554f2582d5ea6043c4156c722496fe632b96466c5ef200bd894408",
+      "token_id": "15206137022853858174041437280794283210578497078101182111513525392214337882144",
+      "question": null,
+      "link": "https://polyvictor.com/whales"
     }
   ]
 }
