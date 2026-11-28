@@ -1,44 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-28T10:20:06.582Z",
+  "generated_at": "2026-11-28T13:34:05.263Z",
   "window_minutes": 30,
-  "count": 2,
+  "count": 1,
   "alerts": [
     {
-      "id": "ac112466-2f9e-4aa2-9e49-bfbda8b150a7",
-      "ts": "2026-11-28T10:18:22+00:00",
+      "id": "e6e5d264-4c70-49a4-9cd7-c4e70edcb3db",
+      "ts": "2026-11-28T13:31:52+00:00",
       "address": "0x190ef2bb8c23f222147684b9dcc6dde2632fb11a",
       "side": "buy",
       "outcome_index": 1,
-      "outcome_label": "NO",
-      "price": 0.9339657783519604,
-      "shares": 56747.2612,
-      "usd_value": 52999.999976,
-      "price_shift_pp": 6.396578733956915,
+      "outcome_label": "Under",
+      "price": 0.9726089517048749,
+      "shares": 30844.873,
+      "usd_value": 29999.999594,
+      "price_shift_pp": 8.06981431077144,
       "alert_reason": "shift",
-      "market_id": null,
-      "condition_id": "0x766276a673a62cc2df10fbd513e52f22062edbb3331e63a718adb88b299d0ca9",
-      "token_id": "97503583406789052889584192788833916020304393015318861507142617857325801946088",
-      "question": null,
-      "link": "https://polyvictor.com/whales"
-    },
-    {
-      "id": "8db0219c-62b8-4ef0-8866-e05797ec2a9f",
-      "ts": "2026-11-28T10:15:53+00:00",
-      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-      "side": "sell",
-      "outcome_index": 0,
-      "outcome_label": "G2",
-      "price": 0.999,
-      "shares": 1553456.87,
-      "usd_value": 1551903.41313,
-      "price_shift_pp": 0,
-      "alert_reason": "size",
-      "market_id": "7415267",
-      "condition_id": "7415267",
-      "token_id": "15206137022853858174041437280794283210578497078101182111513525392214337882144",
-      "question": "Counter-Strike: G2 vs NIP (BO1) - PGL Major Singapore Stage 2",
-      "link": "https://polyvictor.com/markets/7415267"
+      "market_id": "7228051",
+      "condition_id": "0xeddb0eaa83a7c8bcc728864f6fd450312fd393c242c2c4c49fd5254b718119d7",
+      "token_id": "32952138281517109219178357326593070153229655259048098157032146036364992044193",
+      "question": "Hertha BSC vs. Karlsruher SC: O/U 6.5",
+      "link": "https://polyvictor.com/markets/7228051"
     }
   ]
 }
