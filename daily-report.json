@@ -1,71 +1,71 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-11-19",
-  "generated_at": "2026-11-19T14:00:03.678Z",
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T14:00:09.635Z",
   "status": "success",
   "tweet_ids": [
-    "2123416011751723379",
-    "2123416012863254675"
+    "2126677528215523442",
+    "2126677529415102507"
   ],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 124,
-    "total_volume_usd": 6284226.025925001,
-    "unique_whales": 63,
-    "buy_volume_usd": 5557884.891074999,
-    "sell_volume_usd": 726341.13485,
+    "total_fills": 346,
+    "total_volume_usd": 19498154.46155197,
+    "unique_whales": 118,
+    "buy_volume_usd": 16215871.542892,
+    "sell_volume_usd": 3282282.918659999,
     "top_markets": [
       {
-        "market_id": "7158008",
-        "question": "Anthropic IPO closing market cap above $1.1T?",
-        "volume_usd": 1209129.54879,
-        "fills": 6,
-        "link": "https://polyvictor.com/markets/7158008"
+        "market_id": "7415267",
+        "question": "Counter-Strike: G2 vs NIP (BO1) - PGL Major Singapore Stage 2",
+        "volume_usd": 2118620.481529,
+        "fills": 8,
+        "link": "https://polyvictor.com/markets/7415267"
       },
       {
-        "market_id": "6668808",
-        "question": "76ers vs. Magic",
-        "volume_usd": 800224.27424,
+        "market_id": "6783355",
+        "question": "Broncos vs. Steelers",
+        "volume_usd": 1871132.7146699997,
+        "fills": 21,
+        "link": "https://polyvictor.com/markets/6783355"
+      },
+      {
+        "market_id": "7415273",
+        "question": "Counter-Strike: THE ONE vs TheMongolz (BO1) - PGL Major Singapore Stage 2",
+        "volume_usd": 994885.8448399999,
         "fills": 12,
-        "link": "https://polyvictor.com/markets/6668808"
-      },
-      {
-        "market_id": "6668814",
-        "question": "Warriors vs. Mavericks",
-        "volume_usd": 280970.3143,
-        "fills": 3,
-        "link": "https://polyvictor.com/markets/6668814"
+        "link": "https://polyvictor.com/markets/7415273"
       }
     ],
     "top_whales": [
       {
-        "address": "0x084dc4b3faa6c3c7a0c4ddd135a4d9421abb2a54",
-        "volume_usd": 1367666.6349499999,
-        "fills": 9,
-        "link": "https://polyvictor.com/whales/0x084dc4b3faa6c3c7a0c4ddd135a4d9421abb2a54"
+        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+        "volume_usd": 7013073.326656001,
+        "fills": 71,
+        "link": "https://polyvictor.com/whales/0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e"
       },
       {
-        "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-        "volume_usd": 466119.5298000001,
-        "fills": 6,
-        "link": "https://polyvictor.com/whales/0xf0318c32136c2db7fec88b84869aee6a1106c80c"
+        "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+        "volume_usd": 1152181.3926,
+        "fills": 21,
+        "link": "https://polyvictor.com/whales/0x4bff30af91642dc7d2b19a8664378fe55c45fc26"
       },
       {
-        "address": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-        "volume_usd": 348779.66809999995,
-        "fills": 7,
-        "link": "https://polyvictor.com/whales/0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+        "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
+        "volume_usd": 1118359.6660999998,
+        "fills": 18,
+        "link": "https://polyvictor.com/whales/0x492442eab586f242b53bda933fd5de859c8a3782"
       }
     ],
     "biggest_fill": {
-      "address": "0x084dc4b3faa6c3c7a0c4ddd135a4d9421abb2a54",
-      "usd": 593920.06384,
-      "side": "buy",
-      "price": 0.9865781791362126,
-      "market_id": "7158008",
-      "question": "Anthropic IPO closing market cap above $1.1T?",
-      "link": "https://polyvictor.com/markets/7158008"
+      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+      "usd": 1551903.41313,
+      "side": "sell",
+      "price": 0.999,
+      "market_id": "7415267",
+      "question": "Counter-Strike: G2 vs NIP (BO1) - PGL Major Singapore Stage 2",
+      "link": "https://polyvictor.com/markets/7415267"
     }
   }
 }
