@@ -1,44 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-29T19:00:07.039Z",
+  "generated_at": "2026-11-29T20:16:01.669Z",
   "window_minutes": 30,
-  "count": 2,
+  "count": 1,
   "alerts": [
     {
-      "id": "35d08a6b-9651-43b8-8955-8d70bca9f931",
-      "ts": "2026-11-29T18:57:55+00:00",
+      "id": "a01ac8fe-3e9c-4e45-a661-0f002e9228a8",
+      "ts": "2026-11-29T20:15:34+00:00",
       "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
       "side": "buy",
-      "outcome_index": 0,
-      "outcome_label": "Ravens",
-      "price": 0.52,
-      "shares": 170349.62,
-      "usd_value": 88581.8024,
-      "price_shift_pp": -8.999999999999996,
-      "alert_reason": "shift",
-      "market_id": "6902905",
-      "condition_id": "6902905",
-      "token_id": "85950283731933994682282061396049926478670817100428423549552644750092884541497",
-      "question": "Ravens vs. Texans",
-      "link": "https://polyvictor.com/markets/6902905"
-    },
-    {
-      "id": "752bc7b0-f668-4840-a325-aa55bdb6ab34",
-      "ts": "2026-11-29T18:52:07+00:00",
-      "address": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b",
-      "side": "buy",
       "outcome_index": 1,
-      "outcome_label": "Colts",
-      "price": 0.5352874056441198,
-      "shares": 53763.21,
-      "usd_value": 28778.7692,
-      "price_shift_pp": 8.52874056441198,
+      "outcome_label": "Falcons",
+      "price": 0.72,
+      "shares": 46438,
+      "usd_value": 33435.36,
+      "price_shift_pp": 5.459300000000001,
       "alert_reason": "shift",
-      "market_id": "6938254",
-      "condition_id": "6938254",
-      "token_id": "24513769117353380909678129236840277198153599320291847450473358632968202277037",
-      "question": "Spread: Giants (-5.5)",
-      "link": "https://polyvictor.com/markets/6938254"
+      "market_id": "6937668",
+      "condition_id": "6937668",
+      "token_id": "44182486131624359688604762466529111959041851015512255602017926264221772409611",
+      "question": "Spread: Vikings (-5.5)",
+      "link": "https://polyvictor.com/markets/6937668"
     }
   ]
 }
