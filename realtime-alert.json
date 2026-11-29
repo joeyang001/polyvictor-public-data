@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-29T20:16:01.669Z",
+  "generated_at": "2026-11-29T20:30:07.568Z",
   "window_minutes": 30,
-  "count": 1,
+  "count": 2,
   "alerts": [
+    {
+      "id": "2dff8f2e-c689-4592-957f-77766f564f58",
+      "ts": "2026-11-29T20:28:23+00:00",
+      "address": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+      "side": "sell",
+      "outcome_index": 0,
+      "outcome_label": "Vikings",
+      "price": 0.5987429676357277,
+      "shares": 51147.45,
+      "usd_value": 30624.175999999996,
+      "price_shift_pp": 32.54219270123869,
+      "alert_reason": "shift",
+      "market_id": "6937668",
+      "condition_id": "6937668",
+      "token_id": "96200143413716954284374062167202352444933313174281149332841646285142291220545",
+      "question": "Spread: Vikings (-5.5)",
+      "link": "https://polyvictor.com/markets/6937668"
+    },
     {
       "id": "a01ac8fe-3e9c-4e45-a661-0f002e9228a8",
       "ts": "2026-11-29T20:15:34+00:00",
