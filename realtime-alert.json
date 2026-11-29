@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-29T21:04:01.760Z",
+  "generated_at": "2026-11-29T22:32:02.067Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "ab6bd247-e706-4b53-873e-c4fd5e954070",
-      "ts": "2026-11-29T21:02:25+00:00",
-      "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
-      "side": "buy",
+      "id": "dc1b4313-ab01-416b-87cf-b4ce005c82fe",
+      "ts": "2026-11-29T22:31:45+00:00",
+      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+      "side": "sell",
       "outcome_index": 0,
-      "outcome_label": "Ravens",
-      "price": 0.41,
-      "shares": 174507.91,
-      "usd_value": 71548.24309999999,
-      "price_shift_pp": -3.0000000000000027,
-      "alert_reason": "shift",
-      "market_id": "6902905",
-      "condition_id": "6902905",
-      "token_id": "85950283731933994682282061396049926478670817100428423549552644750092884541497",
-      "question": "Ravens vs. Texans",
-      "link": "https://polyvictor.com/markets/6902905"
+      "outcome_label": "Team Liquid",
+      "price": 0.999,
+      "shares": 1592979.91,
+      "usd_value": 1591386.93009,
+      "price_shift_pp": 0,
+      "alert_reason": "size",
+      "market_id": "7452089",
+      "condition_id": "7452089",
+      "token_id": "17208767983710523746565224482361749734351353334653505630961195833142848862307",
+      "question": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
+      "link": "https://polyvictor.com/markets/7452089"
     }
   ]
 }
