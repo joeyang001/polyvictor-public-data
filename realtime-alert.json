@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-29T15:38:01.494Z",
+  "generated_at": "2026-11-29T18:54:02.081Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "8ebe3f9f-57b4-4956-8edb-773849cba014",
-      "ts": "2026-11-29T15:36:47+00:00",
-      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+      "id": "752bc7b0-f668-4840-a325-aa55bdb6ab34",
+      "ts": "2026-11-29T18:52:07+00:00",
+      "address": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b",
       "side": "buy",
-      "outcome_index": 0,
-      "outcome_label": "Team Liquid",
-      "price": 0.4799999999973074,
-      "shares": 59422.363542,
-      "usd_value": 28522.7345,
-      "price_shift_pp": 5.999999999730743,
+      "outcome_index": 1,
+      "outcome_label": "Colts",
+      "price": 0.5352874056441198,
+      "shares": 53763.21,
+      "usd_value": 28778.7692,
+      "price_shift_pp": 8.52874056441198,
       "alert_reason": "shift",
-      "market_id": "7452085",
-      "condition_id": "7452085",
-      "token_id": "83493369055740747063883583350720012573088881457165939293730582820609567188216",
-      "question": "Dota 2: Team Liquid vs Team Yandex - Game 1 Winner",
-      "link": "https://polyvictor.com/markets/7452085"
+      "market_id": "6938254",
+      "condition_id": "6938254",
+      "token_id": "24513769117353380909678129236840277198153599320291847450473358632968202277037",
+      "question": "Spread: Giants (-5.5)",
+      "link": "https://polyvictor.com/markets/6938254"
     }
   ]
 }
