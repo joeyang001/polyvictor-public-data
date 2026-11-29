@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-29T00:42:01.649Z",
+  "generated_at": "2026-11-29T00:58:02.413Z",
   "window_minutes": 30,
   "count": 3,
   "alerts": [
+    {
+      "id": "2147d6f2-fd61-4c35-b637-672a2396f46b",
+      "ts": "2026-11-29T00:57:32+00:00",
+      "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+      "side": "buy",
+      "outcome_index": 0,
+      "outcome_label": "Washington",
+      "price": 0.21,
+      "shares": 250000,
+      "usd_value": 52500,
+      "price_shift_pp": -5.999999984839979,
+      "alert_reason": "shift",
+      "market_id": "7050908",
+      "condition_id": "7050908",
+      "token_id": "98725639775297234926336890505683682695020926579928195797807694436753782649952",
+      "question": "Washington vs. Oregon",
+      "link": "https://polyvictor.com/markets/7050908"
+    },
     {
       "id": "cd869ae4-fcc1-4a3b-9426-adb357a1a191",
       "ts": "2026-11-29T00:41:53+00:00",
@@ -39,24 +57,6 @@
       "token_id": "34540145602897519865322769417004359931777854673625806708245173382643834894072",
       "question": "Auburn vs. Alabama",
       "link": "https://polyvictor.com/markets/7051176"
-    },
-    {
-      "id": "55b598e9-0f40-4f4f-8a55-3f65e94ee10b",
-      "ts": "2026-11-29T00:22:30+00:00",
-      "address": "0x88a6c8e00c4752a8c70d24025fa781fa046a7e77",
-      "side": "sell",
-      "outcome_index": 1,
-      "outcome_label": "Oklahoma State",
-      "price": 0.36,
-      "shares": 547046.45,
-      "usd_value": 196936.72199999998,
-      "price_shift_pp": -10.99999060000188,
-      "alert_reason": "shift",
-      "market_id": "7051066",
-      "condition_id": "7051066",
-      "token_id": "8159963703235445579216975912005303240184389508550761465855902029901529827567",
-      "question": "Kansas vs. Oklahoma State",
-      "link": "https://polyvictor.com/markets/7051066"
     }
   ]
 }
