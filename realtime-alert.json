@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-29T12:08:06.019Z",
+  "generated_at": "2026-11-29T12:16:08.296Z",
   "window_minutes": 30,
-  "count": 2,
+  "count": 3,
   "alerts": [
+    {
+      "id": "46c75291-ab63-4378-a622-00927af965fb",
+      "ts": "2026-11-29T12:14:10+00:00",
+      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+      "side": "buy",
+      "outcome_index": 0,
+      "outcome_label": "Imperial",
+      "price": 0.33159665867241,
+      "shares": 94709.66,
+      "usd_value": 31405.406800000004,
+      "price_shift_pp": -3.8403341312071184,
+      "alert_reason": "shift",
+      "market_id": "7422671",
+      "condition_id": "0xf195485df34a099d1840174bf8c131ee385d78adb25836eba69b37e02f6b1dd1",
+      "token_id": "107901130881507856096236610572427119505967696659749886163327895869389699894882",
+      "question": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
+      "link": "https://polyvictor.com/markets/7422671"
+    },
     {
       "id": "995819f0-e41e-464e-a3e0-aa2041e38cff",
       "ts": "2026-11-29T12:07:17+00:00",
