@@ -1,71 +1,71 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T14:00:09.635Z",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T14:00:08.223Z",
   "status": "success",
   "tweet_ids": [
-    "2126677528215523442",
-    "2126677529415102507"
+    "2127039910221635719",
+    "2127039911345750177"
   ],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 346,
-    "total_volume_usd": 19498154.46155197,
-    "unique_whales": 118,
-    "buy_volume_usd": 16215871.542892,
-    "sell_volume_usd": 3282282.918659999,
+    "total_fills": 331,
+    "total_volume_usd": 18777015.08492,
+    "unique_whales": 113,
+    "buy_volume_usd": 13418066.01214,
+    "sell_volume_usd": 5358949.072779999,
     "top_markets": [
       {
-        "market_id": "7415267",
-        "question": "Counter-Strike: G2 vs NIP (BO1) - PGL Major Singapore Stage 2",
-        "volume_usd": 2118620.481529,
-        "fills": 8,
-        "link": "https://polyvictor.com/markets/7415267"
+        "market_id": "7422649",
+        "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
+        "volume_usd": 1914826.1010059998,
+        "fills": 17,
+        "link": "https://polyvictor.com/markets/7422649"
       },
       {
-        "market_id": "6783355",
-        "question": "Broncos vs. Steelers",
-        "volume_usd": 1871132.7146699997,
-        "fills": 21,
-        "link": "https://polyvictor.com/markets/6783355"
+        "market_id": "7050538",
+        "question": "Oklahoma vs. Missouri",
+        "volume_usd": 841125.42316,
+        "fills": 4,
+        "link": "https://polyvictor.com/markets/7050538"
       },
       {
-        "market_id": "7415273",
-        "question": "Counter-Strike: THE ONE vs TheMongolz (BO1) - PGL Major Singapore Stage 2",
-        "volume_usd": 994885.8448399999,
-        "fills": 12,
-        "link": "https://polyvictor.com/markets/7415273"
+        "market_id": "7422622",
+        "question": "Counter-Strike: NIP vs MIBR (BO1) - PGL Major Singapore Stage 2",
+        "volume_usd": 831178.0281,
+        "fills": 9,
+        "link": "https://polyvictor.com/markets/7422622"
       }
     ],
     "top_whales": [
       {
         "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-        "volume_usd": 7013073.326656001,
-        "fills": 71,
+        "volume_usd": 3942615.947342,
+        "fills": 47,
         "link": "https://polyvictor.com/whales/0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e"
       },
       {
-        "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-        "volume_usd": 1152181.3926,
-        "fills": 21,
-        "link": "https://polyvictor.com/whales/0x4bff30af91642dc7d2b19a8664378fe55c45fc26"
+        "address": "0x88a6c8e00c4752a8c70d24025fa781fa046a7e77",
+        "volume_usd": 2087661.35266,
+        "fills": 16,
+        "link": "https://polyvictor.com/whales/0x88a6c8e00c4752a8c70d24025fa781fa046a7e77"
       },
       {
-        "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
-        "volume_usd": 1118359.6660999998,
-        "fills": 18,
-        "link": "https://polyvictor.com/whales/0x492442eab586f242b53bda933fd5de859c8a3782"
+        "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
+        "volume_usd": 1291243.62209,
+        "fills": 9,
+        "link": "https://polyvictor.com/whales/0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab"
       }
     ],
     "biggest_fill": {
       "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-      "usd": 1551903.41313,
+      "usd": 739056.19401,
       "side": "sell",
       "price": 0.999,
-      "market_id": "7415267",
-      "question": "Counter-Strike: G2 vs NIP (BO1) - PGL Major Singapore Stage 2",
-      "link": "https://polyvictor.com/markets/7415267"
+      "market_id": "7422649",
+      "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
+      "link": "https://polyvictor.com/markets/7422649"
     }
   }
 }
