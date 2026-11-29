@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-29T10:00:07.196Z",
+  "generated_at": "2026-11-29T10:18:16.463Z",
   "window_minutes": 30,
-  "count": 1,
+  "count": 2,
   "alerts": [
+    {
+      "id": "bcb332ad-2da1-494a-98e5-3416305fa9fd",
+      "ts": "2026-11-29T10:17:17+00:00",
+      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+      "side": "buy",
+      "outcome_index": 1,
+      "outcome_label": "Astralis",
+      "price": 0.4224205255556429,
+      "shares": 68651.967046,
+      "usd_value": 29000,
+      "price_shift_pp": 3.24205255556429,
+      "alert_reason": "shift",
+      "market_id": "7422658",
+      "condition_id": "7422658",
+      "token_id": "67118162895434913612528592705166929890747542635405081556818819517900963061493",
+      "question": "Counter-Strike: FUT Esports vs Astralis - Map 1 Winner",
+      "link": "https://polyvictor.com/markets/7422658"
+    },
     {
       "id": "e82bdc91-4c02-4250-8436-92841674c5c3",
       "ts": "2026-11-29T09:59:43+00:00",
