@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-29T13:56:01.476Z",
+  "generated_at": "2026-11-29T14:02:52.524Z",
   "window_minutes": 30,
-  "count": 1,
+  "count": 2,
   "alerts": [
+    {
+      "id": "2b28ca17-a8bd-46e2-895f-bb20042d72b7",
+      "ts": "2026-11-29T14:01:53+00:00",
+      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+      "side": "buy",
+      "outcome_index": 0,
+      "outcome_label": "Team Yandex",
+      "price": 0.6998744318567139,
+      "shares": 193698.81057,
+      "usd_value": 135564.844999,
+      "price_shift_pp": 3.987443204151675,
+      "alert_reason": "shift",
+      "market_id": "7424891",
+      "condition_id": "7424891",
+      "token_id": "80644119980394982876952713078470480062112069799281975447435610159442546092346",
+      "question": "Dota 2: Team Yandex vs 1win (BO3) - BLAST Slam Playoffs",
+      "link": "https://polyvictor.com/markets/7424891"
+    },
     {
       "id": "6e91a61e-81f7-40d2-8349-1e080c465f3e",
       "ts": "2026-11-29T13:54:52+00:00",
