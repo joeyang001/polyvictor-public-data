@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-29T01:28:18.596Z",
+  "generated_at": "2026-11-29T01:38:02.368Z",
   "window_minutes": 30,
-  "count": 2,
+  "count": 3,
   "alerts": [
+    {
+      "id": "e5a86262-eeab-4d85-bc9a-b075bcb961fd",
+      "ts": "2026-11-29T01:37:15+00:00",
+      "address": "0xfe1ac268ff0710dc220792689a5c7dc1f701a67f",
+      "side": "buy",
+      "outcome_index": 0,
+      "outcome_label": "Nets",
+      "price": 0.9969507578317603,
+      "shares": 32847.66,
+      "usd_value": 32747.499530000005,
+      "price_shift_pp": 4.795075811146566,
+      "alert_reason": "shift",
+      "market_id": "7031352",
+      "condition_id": "7031352",
+      "token_id": "55967905228636255916056060400578252650829963401221148840020507927738846312259",
+      "question": "Nets vs. Hornets",
+      "link": "https://polyvictor.com/markets/7031352"
+    },
     {
       "id": "d4596f77-b2e0-434f-b745-9a3d7d65a206",
       "ts": "2026-11-29T01:21:29+00:00",
