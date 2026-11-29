@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-28T21:38:02.626Z",
+  "generated_at": "2026-11-29T00:06:02.774Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "3295ad6d-7474-45c0-8ded-48fbbea833ff",
-      "ts": "2026-11-28T21:36:20+00:00",
+      "id": "dd523b9b-cc7c-4eea-8fec-58614265720b",
+      "ts": "2026-11-29T00:05:56+00:00",
       "address": "0x190ef2bb8c23f222147684b9dcc6dde2632fb11a",
       "side": "buy",
       "outcome_index": 1,
-      "outcome_label": "Under",
-      "price": 0.9317296647631897,
-      "shares": 45120.94,
-      "usd_value": 42040.5183,
-      "price_shift_pp": 3.1729664763189724,
+      "outcome_label": "NO",
+      "price": 0.9739532851795445,
+      "shares": 90353.40945,
+      "usd_value": 87999.99996100001,
+      "price_shift_pp": 3.3953285179544546,
       "alert_reason": "shift",
-      "market_id": "7206880",
-      "condition_id": "7206880",
-      "token_id": "36878043005133781481186814793875492013440486707052221007783754975302417496622",
-      "question": "Real Madrid CF vs. Deportivo Alavés: O/U 5.5",
-      "link": "https://polyvictor.com/markets/7206880"
+      "market_id": null,
+      "condition_id": "0x8efa957dcc7b10915049440efc6f6e29adc339fe8fa3026832be9cbea8fcb388",
+      "token_id": "79585613725454779459667896278082075225381206963584989514205693966798672511513",
+      "question": null,
+      "link": "https://polyvictor.com/whales"
     }
   ]
 }
