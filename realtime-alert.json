@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-29T07:02:46.739Z",
+  "generated_at": "2026-11-29T08:16:01.539Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "a5e0e98e-8e14-41bc-8438-fa53d78a5673",
-      "ts": "2026-11-29T07:00:11+00:00",
-      "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
-      "side": "sell",
+      "id": "0220202a-cf9f-423b-8e5c-611a81659341",
+      "ts": "2026-11-29T08:14:33+00:00",
+      "address": "0xb2ecc073eb0db295df944753a4f7a79c1d1aff36",
+      "side": "buy",
       "outcome_index": 0,
-      "outcome_label": "NIP",
-      "price": 0.999,
-      "shares": 253574.7,
-      "usd_value": 253321.1253,
-      "price_shift_pp": 0,
-      "alert_reason": "size",
-      "market_id": "7422622",
-      "condition_id": "7422622",
-      "token_id": "40126996084163341346657677978929158142642577466399924409324825633969957762645",
-      "question": "Counter-Strike: NIP vs MIBR (BO1) - PGL Major Singapore Stage 2",
-      "link": "https://polyvictor.com/markets/7422622"
+      "outcome_label": "Eternal Fire",
+      "price": 0.7197969293693157,
+      "shares": 52439.39,
+      "usd_value": 37745.7119,
+      "price_shift_pp": 6.97969293693157,
+      "alert_reason": "shift",
+      "market_id": "7422647",
+      "condition_id": "7422647",
+      "token_id": "40629843237067691239102276406169216762073765920711668671260186953096266134733",
+      "question": "Counter-Strike: Eternal Fire vs Lynn Vision - Map 1 Winner",
+      "link": "https://polyvictor.com/markets/7422647"
     }
   ]
 }
