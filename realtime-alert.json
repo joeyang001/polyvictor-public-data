@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-30T12:20:16.341Z",
+  "generated_at": "2026-11-30T12:28:17.949Z",
   "window_minutes": 30,
-  "count": 1,
+  "count": 2,
   "alerts": [
+    {
+      "id": "c5e48a37-f6ed-4030-b090-6b3920d3b6e3",
+      "ts": "2026-11-30T12:25:25+00:00",
+      "address": "0x03b779f76a3478050c199d0e209481bc54e96a9c",
+      "side": "buy",
+      "outcome_index": 1,
+      "outcome_label": "PVISION",
+      "price": 0.7491563786829512,
+      "shares": 102448.800787,
+      "usd_value": 76750.17259799999,
+      "price_shift_pp": 15.915637868295118,
+      "alert_reason": "shift",
+      "market_id": "7451224",
+      "condition_id": "7451224",
+      "token_id": "106367877783314708317653955173742855379442960780353914799371079817569528671956",
+      "question": "Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Stage 2",
+      "link": "https://polyvictor.com/markets/7451224"
+    },
     {
       "id": "0d78be2a-9235-4607-8e81-29cf17fe1f36",
       "ts": "2026-11-30T12:19:03+00:00",
