@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-11-29T22:32:02.067Z",
+  "generated_at": "2026-11-30T00:26:01.829Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "dc1b4313-ab01-416b-87cf-b4ce005c82fe",
-      "ts": "2026-11-29T22:31:45+00:00",
-      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-      "side": "sell",
-      "outcome_index": 0,
-      "outcome_label": "Team Liquid",
-      "price": 0.999,
-      "shares": 1592979.91,
-      "usd_value": 1591386.93009,
-      "price_shift_pp": 0,
+      "id": "022cba59-6320-4ff3-910f-92864f29a155",
+      "ts": "2026-11-30T00:24:24+00:00",
+      "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+      "side": "buy",
+      "outcome_index": 1,
+      "outcome_label": "49ers",
+      "price": 0.8988694898943492,
+      "shares": 279757.34,
+      "usd_value": 251465.33750000005,
+      "price_shift_pp": 0.8869489983349244,
       "alert_reason": "size",
-      "market_id": "7452089",
-      "condition_id": "7452089",
-      "token_id": "17208767983710523746565224482361749734351353334653505630961195833142848862307",
-      "question": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
-      "link": "https://polyvictor.com/markets/7452089"
+      "market_id": "6902950",
+      "condition_id": "6902950",
+      "token_id": "13057864097725041021348674776849103139666406395773658257455457625675269236889",
+      "question": "Seahawks vs. 49ers",
+      "link": "https://polyvictor.com/markets/6902950"
     }
   ]
 }
