@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-01T09:30:02.226Z",
+  "generated_at": "2026-12-01T09:38:01.419Z",
   "window_minutes": 30,
-  "count": 1,
+  "count": 2,
   "alerts": [
+    {
+      "id": "11dfdd68-7145-46d0-96b8-cc94cbe326e6",
+      "ts": "2026-12-01T09:35:55+00:00",
+      "address": "0x4f53058cc60f2a4bcdfe5670b2da90196e1367d3",
+      "side": "sell",
+      "outcome_index": 0,
+      "outcome_label": "Alexandr Binda",
+      "price": 0.99,
+      "shares": 283078.29,
+      "usd_value": 280247.5071,
+      "price_shift_pp": 0,
+      "alert_reason": "size",
+      "market_id": "7476872",
+      "condition_id": "7476872",
+      "token_id": "35616093986623638394374973312874832808679666966930690087772907012446404244955",
+      "question": "Soma Bay 2: Alexandr Binda vs Maxim Zhukov",
+      "link": "https://polyvictor.com/markets/7476872"
+    },
     {
       "id": "4c2988d1-8c69-4897-a1b2-8d4926b0dade",
       "ts": "2026-12-01T09:29:19+00:00",
