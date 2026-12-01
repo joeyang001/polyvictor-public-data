@@ -1,71 +1,71 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T14:00:10.447Z",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T14:00:07.250Z",
   "status": "success",
   "tweet_ids": [
-    "2127402306945556753",
-    "2127402308388475336"
+    "2127764681737502839",
+    "2127764682920362406"
   ],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 331,
-    "total_volume_usd": 19748240.210756,
-    "unique_whales": 111,
-    "buy_volume_usd": 12918114.081586013,
-    "sell_volume_usd": 6830126.129169998,
+    "total_fills": 176,
+    "total_volume_usd": 8152879.168174003,
+    "unique_whales": 79,
+    "buy_volume_usd": 6030887.130974001,
+    "sell_volume_usd": 2121992.0372,
     "top_markets": [
       {
-        "market_id": "7452089",
-        "question": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
-        "volume_usd": 2811389.7102699997,
-        "fills": 15,
-        "link": "https://polyvictor.com/markets/7452089"
+        "market_id": "1339767",
+        "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+        "volume_usd": 956545.15944,
+        "fills": 18,
+        "link": "https://polyvictor.com/markets/1339767"
       },
       {
-        "market_id": "6902950",
-        "question": "Seahawks vs. 49ers",
-        "volume_usd": 1368928.0777809997,
-        "fills": 23,
-        "link": "https://polyvictor.com/markets/6902950"
+        "market_id": "7086123",
+        "question": "Nuggets vs. Pistons",
+        "volume_usd": 895019.5078000001,
+        "fills": 12,
+        "link": "https://polyvictor.com/markets/7086123"
       },
       {
-        "market_id": "7424891",
-        "question": "Dota 2: Team Yandex vs 1win (BO3) - BLAST Slam Playoffs",
-        "volume_usd": 899678.8405800001,
-        "fills": 1,
-        "link": "https://polyvictor.com/markets/7424891"
+        "market_id": "7476826",
+        "question": "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
+        "volume_usd": 445666.5838000001,
+        "fills": 6,
+        "link": "https://polyvictor.com/markets/7476826"
       }
     ],
     "top_whales": [
       {
         "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-        "volume_usd": 5489940.258549,
-        "fills": 33,
+        "volume_usd": 929412.923299,
+        "fills": 15,
         "link": "https://polyvictor.com/whales/0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e"
       },
       {
-        "address": "0x190ef2bb8c23f222147684b9dcc6dde2632fb11a",
-        "volume_usd": 1620597.314032,
-        "fills": 21,
-        "link": "https://polyvictor.com/whales/0x190ef2bb8c23f222147684b9dcc6dde2632fb11a"
+        "address": "0x12bb1f6b17ea7d173b7605944c217ab7e11919c5",
+        "volume_usd": 887778.0240399998,
+        "fills": 16,
+        "link": "https://polyvictor.com/whales/0x12bb1f6b17ea7d173b7605944c217ab7e11919c5"
       },
       {
-        "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-        "volume_usd": 1341993.6705000005,
-        "fills": 13,
-        "link": "https://polyvictor.com/whales/0x4bff30af91642dc7d2b19a8664378fe55c45fc26"
+        "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+        "volume_usd": 806311.2512,
+        "fills": 10,
+        "link": "https://polyvictor.com/whales/0xf0318c32136c2db7fec88b84869aee6a1106c80c"
       }
     ],
     "biggest_fill": {
-      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-      "usd": 1591386.93009,
-      "side": "sell",
-      "price": 0.999,
-      "market_id": "7452089",
-      "question": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
-      "link": "https://polyvictor.com/markets/7452089"
+      "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+      "usd": 337891.3728,
+      "side": "buy",
+      "price": 0.64,
+      "market_id": "7086123",
+      "question": "Nuggets vs. Pistons",
+      "link": "https://polyvictor.com/markets/7086123"
     }
   }
 }
