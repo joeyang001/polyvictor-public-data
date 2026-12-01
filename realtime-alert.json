@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-01T04:08:03.471Z",
+  "generated_at": "2026-12-01T09:30:02.226Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "6b88ea92-9380-4f00-9cb4-1ec0ee402709",
-      "ts": "2026-12-01T04:06:04+00:00",
-      "address": "0x033eeb3efed4a42059faace467c5c3f6eb2e1bb9",
-      "side": "sell",
+      "id": "4c2988d1-8c69-4897-a1b2-8d4926b0dade",
+      "ts": "2026-12-01T09:29:19+00:00",
+      "address": "0x4f53058cc60f2a4bcdfe5670b2da90196e1367d3",
+      "side": "buy",
       "outcome_index": 0,
-      "outcome_label": "Yes",
-      "price": 0.9304397938758101,
-      "shares": 29494.84,
-      "usd_value": 27443.17285,
-      "price_shift_pp": -4.956020612418987,
+      "outcome_label": "Alexandr Binda",
+      "price": 0.6189179426681664,
+      "shares": 43010.66,
+      "usd_value": 26620.069199999998,
+      "price_shift_pp": 4.984031349183516,
       "alert_reason": "shift",
-      "market_id": "7470930",
-      "condition_id": "7470930",
-      "token_id": "68697415845925161482185818690598529298258061897033421147603582722142632564462",
-      "question": "Derrick White: Rebounds O/U 1.5",
-      "link": "https://polyvictor.com/markets/7470930"
+      "market_id": "7476872",
+      "condition_id": "7476872",
+      "token_id": "35616093986623638394374973312874832808679666966930690087772907012446404244955",
+      "question": "Soma Bay 2: Alexandr Binda vs Maxim Zhukov",
+      "link": "https://polyvictor.com/markets/7476872"
     }
   ]
 }
