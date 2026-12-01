@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-01T00:02:28.250Z",
+  "generated_at": "2026-12-01T04:08:03.471Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "45d87c9c-2830-46c3-8c21-d82c48364da7",
-      "ts": "2026-12-01T00:00:38+00:00",
-      "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-      "side": "buy",
-      "outcome_index": 1,
-      "outcome_label": "Pistons",
-      "price": 0.64,
-      "shares": 527955.27,
-      "usd_value": 337891.3728,
-      "price_shift_pp": 0,
-      "alert_reason": "size",
-      "market_id": "7086123",
-      "condition_id": "7086123",
-      "token_id": "105669297936904737175373880951575053033613075437504467423321399743648509199398",
-      "question": "Nuggets vs. Pistons",
-      "link": "https://polyvictor.com/markets/7086123"
+      "id": "6b88ea92-9380-4f00-9cb4-1ec0ee402709",
+      "ts": "2026-12-01T04:06:04+00:00",
+      "address": "0x033eeb3efed4a42059faace467c5c3f6eb2e1bb9",
+      "side": "sell",
+      "outcome_index": 0,
+      "outcome_label": "Yes",
+      "price": 0.9304397938758101,
+      "shares": 29494.84,
+      "usd_value": 27443.17285,
+      "price_shift_pp": -4.956020612418987,
+      "alert_reason": "shift",
+      "market_id": "7470930",
+      "condition_id": "7470930",
+      "token_id": "68697415845925161482185818690598529298258061897033421147603582722142632564462",
+      "question": "Derrick White: Rebounds O/U 1.5",
+      "link": "https://polyvictor.com/markets/7470930"
     }
   ]
 }
