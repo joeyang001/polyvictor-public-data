@@ -1,71 +1,71 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T14:00:07.250Z",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T14:00:05.206Z",
   "status": "success",
   "tweet_ids": [
-    "2127764681737502839",
-    "2127764682920362406"
+    "2128127059280957875",
+    "2128127060459573351"
   ],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 176,
-    "total_volume_usd": 8152879.168174003,
-    "unique_whales": 79,
-    "buy_volume_usd": 6030887.130974001,
-    "sell_volume_usd": 2121992.0372,
+    "total_fills": 177,
+    "total_volume_usd": 8931244.636738997,
+    "unique_whales": 78,
+    "buy_volume_usd": 6877263.789779001,
+    "sell_volume_usd": 2053980.8469599995,
     "top_markets": [
       {
-        "market_id": "1339767",
-        "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-        "volume_usd": 956545.15944,
-        "fills": 18,
-        "link": "https://polyvictor.com/markets/1339767"
+        "market_id": "7110966",
+        "question": "Pacers vs. Cavaliers",
+        "volume_usd": 563252.1289979998,
+        "fills": 15,
+        "link": "https://polyvictor.com/markets/7110966"
       },
       {
-        "market_id": "7086123",
-        "question": "Nuggets vs. Pistons",
-        "volume_usd": 895019.5078000001,
-        "fills": 12,
-        "link": "https://polyvictor.com/markets/7086123"
+        "market_id": "7499713",
+        "question": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
+        "volume_usd": 500995.77423,
+        "fills": 5,
+        "link": "https://polyvictor.com/markets/7499713"
       },
       {
-        "market_id": "7476826",
-        "question": "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
-        "volume_usd": 445666.5838000001,
-        "fills": 6,
-        "link": "https://polyvictor.com/markets/7476826"
+        "market_id": "7110977",
+        "question": "Knicks vs. Bulls",
+        "volume_usd": 434125.3015,
+        "fills": 7,
+        "link": "https://polyvictor.com/markets/7110977"
       }
     ],
     "top_whales": [
       {
-        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-        "volume_usd": 929412.923299,
-        "fills": 15,
-        "link": "https://polyvictor.com/whales/0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e"
+        "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+        "volume_usd": 1035744.4897999999,
+        "fills": 17,
+        "link": "https://polyvictor.com/whales/0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
       },
       {
-        "address": "0x12bb1f6b17ea7d173b7605944c217ab7e11919c5",
-        "volume_usd": 887778.0240399998,
-        "fills": 16,
-        "link": "https://polyvictor.com/whales/0x12bb1f6b17ea7d173b7605944c217ab7e11919c5"
-      },
-      {
-        "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-        "volume_usd": 806311.2512,
+        "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
+        "volume_usd": 888169.4869499999,
         "fills": 10,
-        "link": "https://polyvictor.com/whales/0xf0318c32136c2db7fec88b84869aee6a1106c80c"
+        "link": "https://polyvictor.com/whales/0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375"
+      },
+      {
+        "address": "0x9b89ef1f344d3e17b37ccdff3bccf62d04f04244",
+        "volume_usd": 778896.14392,
+        "fills": 15,
+        "link": "https://polyvictor.com/whales/0x9b89ef1f344d3e17b37ccdff3bccf62d04f04244"
       }
     ],
     "biggest_fill": {
-      "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-      "usd": 337891.3728,
-      "side": "buy",
-      "price": 0.64,
-      "market_id": "7086123",
-      "question": "Nuggets vs. Pistons",
-      "link": "https://polyvictor.com/markets/7086123"
+      "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
+      "usd": 263539.04715,
+      "side": "sell",
+      "price": 0.999,
+      "market_id": "7499713",
+      "question": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
+      "link": "https://polyvictor.com/markets/7499713"
     }
   }
 }
