@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-02T09:26:01.880Z",
+  "generated_at": "2026-12-02T17:16:02.274Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "0c3c501e-aac9-4113-9263-550557bca35c",
-      "ts": "2026-12-02T09:24:29+00:00",
-      "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
+      "id": "c428c1b3-2fc5-4dac-85d7-f259e054728d",
+      "ts": "2026-12-02T17:14:52+00:00",
+      "address": "0x8a4c788f043023b8b28a762216d037e9f148532b",
       "side": "sell",
-      "outcome_index": 0,
-      "outcome_label": "Spirit",
-      "price": 0.999,
-      "shares": 263802.85,
-      "usd_value": 263539.04715,
-      "price_shift_pp": 0,
-      "alert_reason": "size",
-      "market_id": "7499713",
-      "condition_id": "7499713",
-      "token_id": "31426970864560258637748835396747063174042175976352528235267034694006711101441",
-      "question": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
-      "link": "https://polyvictor.com/markets/7499713"
+      "outcome_index": 1,
+      "outcome_label": "No",
+      "price": 0.7066472672337069,
+      "shares": 38100.77,
+      "usd_value": 26923.805,
+      "price_shift_pp": 3.1606793834499602,
+      "alert_reason": "shift",
+      "market_id": "7276615",
+      "condition_id": "7276615",
+      "token_id": "46807015768485011453353337490703995184311819415093969955388320911741004119149",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
+      "link": "https://polyvictor.com/markets/7276615"
     }
   ]
 }
