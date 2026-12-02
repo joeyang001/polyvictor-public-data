@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-02T02:02:04.035Z",
+  "generated_at": "2026-12-02T09:26:01.880Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "f6ddf8e3-056d-45b9-9523-d8f98e48c54a",
-      "ts": "2026-12-02T02:01:07+00:00",
-      "address": "0x6db568e61e5e3de7d87f831431b673f38ce2e279",
-      "side": "buy",
+      "id": "0c3c501e-aac9-4113-9263-550557bca35c",
+      "ts": "2026-12-02T09:24:29+00:00",
+      "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
+      "side": "sell",
       "outcome_index": 0,
-      "outcome_label": "YES",
-      "price": 0.9890296302118015,
-      "shares": 69471.66,
-      "usd_value": 68709.53020000001,
-      "price_shift_pp": 25.997339272475994,
-      "alert_reason": "shift",
-      "market_id": null,
-      "condition_id": "0x0edae45db936dcffcd9d8afe60ccbdd7ec669a31e48939a9ff1b79e2d7dcc930",
-      "token_id": "104830587626129905126716615876055703288817937048845152993454387504321323648229",
-      "question": null,
-      "link": "https://polyvictor.com/whales"
+      "outcome_label": "Spirit",
+      "price": 0.999,
+      "shares": 263802.85,
+      "usd_value": 263539.04715,
+      "price_shift_pp": 0,
+      "alert_reason": "size",
+      "market_id": "7499713",
+      "condition_id": "7499713",
+      "token_id": "31426970864560258637748835396747063174042175976352528235267034694006711101441",
+      "question": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
+      "link": "https://polyvictor.com/markets/7499713"
     }
   ]
 }
