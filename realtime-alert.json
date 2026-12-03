@@ -1,26 +1,44 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-03T05:54:08.732Z",
+  "generated_at": "2026-12-03T06:12:09.074Z",
   "window_minutes": 30,
-  "count": 1,
+  "count": 2,
   "alerts": [
+    {
+      "id": "0eac13b4-b5ef-490b-ba89-ba204c1c7be2",
+      "ts": "2026-12-03T06:11:02+00:00",
+      "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
+      "side": "sell",
+      "outcome_index": 0,
+      "outcome_label": "Spirit",
+      "price": 0.999,
+      "shares": 519633.42,
+      "usd_value": 519113.78657999996,
+      "price_shift_pp": 0,
+      "alert_reason": "size",
+      "market_id": "7536657",
+      "condition_id": "7536657",
+      "token_id": "113206882024927120336252111023379136260837033044633251145534349955532238327533",
+      "question": "Counter-Strike: Spirit vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+      "link": "https://polyvictor.com/markets/7536657"
+    },
     {
       "id": "5cfcbdb7-6ba6-43b7-893b-07ae6df532db",
       "ts": "2026-12-03T05:50:21+00:00",
       "address": "0x731a241767938bb23d1b2fac4c9cd2f3cea9033f",
       "side": "buy",
       "outcome_index": 0,
-      "outcome_label": "YES",
+      "outcome_label": "Yes",
       "price": 0.9899637358566836,
       "shares": 26618.58,
       "usd_value": 26351.428900000003,
       "price_shift_pp": 4.996373585668367,
       "alert_reason": "shift",
-      "market_id": null,
+      "market_id": "7468932",
       "condition_id": "0xb7fe442c015c0eaf92728a9b6dd9154f9776e16edd82b4f11af02cf35e53a678",
       "token_id": "71412858720788380569205089839130808721903354098121977444219578197834547075436",
-      "question": null,
-      "link": "https://polyvictor.com/whales"
+      "question": "Will Ethereum dip to $1,600 November 30-December 6?",
+      "link": "https://polyvictor.com/markets/7468932"
     }
   ]
 }
