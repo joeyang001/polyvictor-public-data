@@ -1,71 +1,71 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T14:00:05.206Z",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T14:00:08.521Z",
   "status": "success",
   "tweet_ids": [
-    "2128127059280957875",
-    "2128127060459573351"
+    "2128489462258618601",
+    "2128489463638573519"
   ],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 177,
-    "total_volume_usd": 8931244.636738997,
-    "unique_whales": 78,
-    "buy_volume_usd": 6877263.789779001,
-    "sell_volume_usd": 2053980.8469599995,
+    "total_fills": 252,
+    "total_volume_usd": 13404475.986642998,
+    "unique_whales": 102,
+    "buy_volume_usd": 10151217.468673,
+    "sell_volume_usd": 3253258.517970001,
     "top_markets": [
       {
-        "market_id": "7110966",
-        "question": "Pacers vs. Cavaliers",
-        "volume_usd": 563252.1289979998,
-        "fills": 15,
-        "link": "https://polyvictor.com/markets/7110966"
+        "market_id": "7536622",
+        "question": "Counter-Strike: BetBoom Team vs Legacy (BO3) - PGL Major Singapore Stage 3",
+        "volume_usd": 1071025.7296,
+        "fills": 9,
+        "link": "https://polyvictor.com/markets/7536622"
       },
       {
-        "market_id": "7499713",
-        "question": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
-        "volume_usd": 500995.77423,
+        "market_id": "7536657",
+        "question": "Counter-Strike: Spirit vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+        "volume_usd": 880625.57568,
         "fills": 5,
-        "link": "https://polyvictor.com/markets/7499713"
+        "link": "https://polyvictor.com/markets/7536657"
       },
       {
-        "market_id": "7110977",
-        "question": "Knicks vs. Bulls",
-        "volume_usd": 434125.3015,
-        "fills": 7,
-        "link": "https://polyvictor.com/markets/7110977"
+        "market_id": "7536644",
+        "question": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
+        "volume_usd": 763019.702399,
+        "fills": 10,
+        "link": "https://polyvictor.com/markets/7536644"
       }
     ],
     "top_whales": [
       {
         "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
-        "volume_usd": 1035744.4897999999,
-        "fills": 17,
+        "volume_usd": 1332848.76569,
+        "fills": 14,
         "link": "https://polyvictor.com/whales/0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
       },
       {
         "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
-        "volume_usd": 888169.4869499999,
-        "fills": 10,
+        "volume_usd": 1258730.1181990001,
+        "fills": 8,
         "link": "https://polyvictor.com/whales/0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375"
       },
       {
-        "address": "0x9b89ef1f344d3e17b37ccdff3bccf62d04f04244",
-        "volume_usd": 778896.14392,
-        "fills": 15,
-        "link": "https://polyvictor.com/whales/0x9b89ef1f344d3e17b37ccdff3bccf62d04f04244"
+        "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
+        "volume_usd": 1146248.66048,
+        "fills": 6,
+        "link": "https://polyvictor.com/whales/0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab"
       }
     ],
     "biggest_fill": {
-      "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
-      "usd": 263539.04715,
+      "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
+      "usd": 519113.78657999996,
       "side": "sell",
       "price": 0.999,
-      "market_id": "7499713",
-      "question": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
-      "link": "https://polyvictor.com/markets/7499713"
+      "market_id": "7536657",
+      "question": "Counter-Strike: Spirit vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+      "link": "https://polyvictor.com/markets/7536657"
     }
   }
 }
