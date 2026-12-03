@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-03T06:12:09.074Z",
+  "generated_at": "2026-12-03T06:14:05.762Z",
   "window_minutes": 30,
-  "count": 2,
+  "count": 3,
   "alerts": [
+    {
+      "id": "c61de55b-1ece-42e5-944d-0555c8d197c0",
+      "ts": "2026-12-03T06:13:16+00:00",
+      "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
+      "side": "buy",
+      "outcome_index": 0,
+      "outcome_label": "BetBoom Team",
+      "price": 0.61,
+      "shares": 435447.68,
+      "usd_value": 265623.0848,
+      "price_shift_pp": 0.0000014029999717557473,
+      "alert_reason": "size",
+      "market_id": "7536622",
+      "condition_id": "7536622",
+      "token_id": "237516888681682419363661221890540274440560418161583982018526626399820057715",
+      "question": "Counter-Strike: BetBoom Team vs Legacy (BO3) - PGL Major Singapore Stage 3",
+      "link": "https://polyvictor.com/markets/7536622"
+    },
     {
       "id": "0eac13b4-b5ef-490b-ba89-ba204c1c7be2",
       "ts": "2026-12-03T06:11:02+00:00",
