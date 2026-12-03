@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-03T11:14:05.188Z",
+  "generated_at": "2026-12-03T11:26:02.957Z",
   "window_minutes": 30,
-  "count": 1,
+  "count": 2,
   "alerts": [
+    {
+      "id": "87c4acd5-2027-46bc-9977-08b3bcc53f5a",
+      "ts": "2026-12-03T11:25:23+00:00",
+      "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+      "side": "buy",
+      "outcome_index": 0,
+      "outcome_label": "FURIA",
+      "price": 0.55,
+      "shares": 784317.07,
+      "usd_value": 431374.3885,
+      "price_shift_pp": 0,
+      "alert_reason": "size",
+      "market_id": "7536644",
+      "condition_id": "7536644",
+      "token_id": "83234091825857406301972724680053963182526022798969892449811969770291372945764",
+      "question": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
+      "link": "https://polyvictor.com/markets/7536644"
+    },
     {
       "id": "8f548762-c4d7-45dd-8a1c-388e15ced78d",
       "ts": "2026-12-03T11:13:15+00:00",
