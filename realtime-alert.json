@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-03T16:42:08.756Z",
+  "generated_at": "2026-12-03T21:52:04.866Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "dae8f2e0-85b0-4621-b914-f6ba5cfcc6c8",
-      "ts": "2026-12-03T16:40:29+00:00",
-      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+      "id": "37837d37-f4c3-4bd0-94b5-2ecbe4518f57",
+      "ts": "2026-12-03T21:51:39+00:00",
+      "address": "0xdcc0d387f0af3628ff1f2aebffb17ece397822e1",
       "side": "sell",
       "outcome_index": 1,
-      "outcome_label": "NIP",
-      "price": 0.999,
-      "shares": 477510.59,
-      "usd_value": 477033.07941,
-      "price_shift_pp": 0,
-      "alert_reason": "size",
-      "market_id": "7536633",
-      "condition_id": "7536633",
-      "token_id": "64369765498441953970963107797246022741141325675663112072159728203808528028431",
-      "question": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
-      "link": "https://polyvictor.com/markets/7536633"
+      "outcome_label": "No",
+      "price": 0.8676642815090823,
+      "shares": 29317.42,
+      "usd_value": 25437.678159999996,
+      "price_shift_pp": -3.733568229077433,
+      "alert_reason": "shift",
+      "market_id": "682705",
+      "condition_id": "682705",
+      "token_id": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
+      "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+      "link": "https://polyvictor.com/markets/682705"
     }
   ]
 }
