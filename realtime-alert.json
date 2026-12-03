@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-03T13:56:01.857Z",
+  "generated_at": "2026-12-03T16:42:08.756Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "0175a5b7-0516-4576-9c99-a7240d7e4ee9",
-      "ts": "2026-12-03T13:55:40+00:00",
-      "address": "0x972ca06ca3be26c448fbe952a7c5cd187ebb9492",
+      "id": "dae8f2e0-85b0-4621-b914-f6ba5cfcc6c8",
+      "ts": "2026-12-03T16:40:29+00:00",
+      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
       "side": "sell",
-      "outcome_index": 0,
-      "outcome_label": "Yes",
-      "price": 0.6605602720560633,
-      "shares": 38253.88,
-      "usd_value": 25268.993379999996,
-      "price_shift_pp": 24.75602727090277,
-      "alert_reason": "shift",
-      "market_id": "1339767",
-      "condition_id": "1339767",
-      "token_id": "13887983551129862992605123088744175927084435631400400451585519366058907542147",
-      "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-      "link": "https://polyvictor.com/markets/1339767"
+      "outcome_index": 1,
+      "outcome_label": "NIP",
+      "price": 0.999,
+      "shares": 477510.59,
+      "usd_value": 477033.07941,
+      "price_shift_pp": 0,
+      "alert_reason": "size",
+      "market_id": "7536633",
+      "condition_id": "7536633",
+      "token_id": "64369765498441953970963107797246022741141325675663112072159728203808528028431",
+      "question": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
+      "link": "https://polyvictor.com/markets/7536633"
     }
   ]
 }
