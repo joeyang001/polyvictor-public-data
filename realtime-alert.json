@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-04T00:48:02.220Z",
+  "generated_at": "2026-12-04T01:14:02.779Z",
   "window_minutes": 30,
-  "count": 1,
+  "count": 2,
   "alerts": [
+    {
+      "id": "f3bca5a0-255a-456c-b2f8-94cbd498c586",
+      "ts": "2026-12-04T01:12:45+00:00",
+      "address": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+      "side": "buy",
+      "outcome_index": 1,
+      "outcome_label": "NO",
+      "price": 0.998997148634051,
+      "shares": 70141.821,
+      "usd_value": 70071.479179,
+      "price_shift_pp": 10.899715564192569,
+      "alert_reason": "shift",
+      "market_id": null,
+      "condition_id": "0xbb7afc0309227634637bc415e5e3d28ee083824e72d48e59c828f2ea1a0a143f",
+      "token_id": "77638186444526788646862805075983212958926916839742942399183089846847348554586",
+      "question": null,
+      "link": "https://polyvictor.com/whales"
+    },
     {
       "id": "dd4f691e-7294-4098-a3ac-2cc40a539933",
       "ts": "2026-12-04T00:47:03+00:00",
