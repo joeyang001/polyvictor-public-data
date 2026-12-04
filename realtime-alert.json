@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-04T00:16:02.256Z",
+  "generated_at": "2026-12-04T00:48:02.220Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "a78f4b3f-03ce-4b3a-a152-87af0192f0a7",
-      "ts": "2026-12-04T00:15:51+00:00",
-      "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+      "id": "dd4f691e-7294-4098-a3ac-2cc40a539933",
+      "ts": "2026-12-04T00:47:03+00:00",
+      "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
       "side": "buy",
-      "outcome_index": 0,
-      "outcome_label": "Chiefs",
-      "price": 0.5,
-      "shares": 600000,
-      "usd_value": 300000,
+      "outcome_index": 1,
+      "outcome_label": "Rams",
+      "price": 0.56,
+      "shares": 596397,
+      "usd_value": 333982.32,
       "price_shift_pp": 0,
       "alert_reason": "size",
-      "market_id": "7166321",
-      "condition_id": "7166321",
-      "token_id": "41759905716400606647078786966427979896667548153125754792608858623622998428446",
-      "question": "Chiefs vs. Rams",
-      "link": "https://polyvictor.com/markets/7166321"
+      "market_id": "7314289",
+      "condition_id": "7314289",
+      "token_id": "72116946244184676850971183597934851508877201779857337173133408322036183971587",
+      "question": "Spread: Chiefs (-2.5)",
+      "link": "https://polyvictor.com/markets/7314289"
     }
   ]
 }
