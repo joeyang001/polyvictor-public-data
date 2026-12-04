@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-04T21:58:01.465Z",
+  "generated_at": "2026-12-04T22:50:04.301Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "e5c3ace0-97e5-4074-af0f-fe0e8c6142fc",
-      "ts": "2026-12-04T21:56:06+00:00",
-      "address": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
-      "side": "buy",
+      "id": "78d7140d-3aa4-45da-a091-cffde501341f",
+      "ts": "2026-12-04T22:48:11+00:00",
+      "address": "0xb70c4f38ce25d986a9da3f3190cbae87660934ca",
+      "side": "sell",
       "outcome_index": 1,
       "outcome_label": "No",
-      "price": 0.983,
-      "shares": 351958.06,
-      "usd_value": 345974.77298,
-      "price_shift_pp": -0.09998162044395631,
-      "alert_reason": "size",
-      "market_id": "3215007",
-      "condition_id": "3215007",
-      "token_id": "8077351031134730167836761678618167504307708651130165095377248922919635337796",
-      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-      "link": "https://polyvictor.com/markets/3215007"
+      "price": 0.1928938511364113,
+      "shares": 142472.18,
+      "usd_value": 27482.007479999993,
+      "price_shift_pp": 10.24284627140872,
+      "alert_reason": "shift",
+      "market_id": "701502",
+      "condition_id": "701502",
+      "token_id": "20326394798700413571801660749437036272627203479853632032510011746755865615562",
+      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+      "link": "https://polyvictor.com/markets/701502"
     }
   ]
 }
