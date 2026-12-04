@@ -1,71 +1,71 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T14:00:08.521Z",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T14:00:08.429Z",
   "status": "success",
   "tweet_ids": [
-    "2128489462258618601",
-    "2128489463638573519"
+    "2128851850224877842",
+    "2128851851424489941"
   ],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 252,
-    "total_volume_usd": 13404475.986642998,
-    "unique_whales": 102,
-    "buy_volume_usd": 10151217.468673,
-    "sell_volume_usd": 3253258.517970001,
+    "total_fills": 103,
+    "total_volume_usd": 6180244.451576,
+    "unique_whales": 60,
+    "buy_volume_usd": 5058981.190846,
+    "sell_volume_usd": 1121263.26073,
     "top_markets": [
       {
-        "market_id": "7536622",
-        "question": "Counter-Strike: BetBoom Team vs Legacy (BO3) - PGL Major Singapore Stage 3",
-        "volume_usd": 1071025.7296,
-        "fills": 9,
-        "link": "https://polyvictor.com/markets/7536622"
+        "market_id": "7166321",
+        "question": "Chiefs vs. Rams",
+        "volume_usd": 1155423.2338,
+        "fills": 17,
+        "link": "https://polyvictor.com/markets/7166321"
       },
       {
-        "market_id": "7536657",
-        "question": "Counter-Strike: Spirit vs Nemiga (BO3) - PGL Major Singapore Stage 3",
-        "volume_usd": 880625.57568,
-        "fills": 5,
-        "link": "https://polyvictor.com/markets/7536657"
+        "market_id": "7536633",
+        "question": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
+        "volume_usd": 820238.28831,
+        "fills": 6,
+        "link": "https://polyvictor.com/markets/7536633"
       },
       {
-        "market_id": "7536644",
-        "question": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
-        "volume_usd": 763019.702399,
-        "fills": 10,
-        "link": "https://polyvictor.com/markets/7536644"
+        "market_id": "7166221",
+        "question": "Jazz vs. Trail Blazers",
+        "volume_usd": 446103.39260900003,
+        "fills": 7,
+        "link": "https://polyvictor.com/markets/7166221"
       }
     ],
     "top_whales": [
       {
+        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+        "volume_usd": 782316.9094100001,
+        "fills": 4,
+        "link": "https://polyvictor.com/whales/0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e"
+      },
+      {
         "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
-        "volume_usd": 1332848.76569,
-        "fills": 14,
+        "volume_usd": 677484.435499,
+        "fills": 7,
         "link": "https://polyvictor.com/whales/0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
       },
       {
-        "address": "0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375",
-        "volume_usd": 1258730.1181990001,
-        "fills": 8,
-        "link": "https://polyvictor.com/whales/0x1a5c09d9a082aaf2a543b1fc7bce36c41dd8a375"
-      },
-      {
-        "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
-        "volume_usd": 1146248.66048,
-        "fills": 6,
-        "link": "https://polyvictor.com/whales/0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab"
+        "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+        "volume_usd": 412398.71,
+        "fills": 4,
+        "link": "https://polyvictor.com/whales/0x84cfffc3f16dcc353094de30d4a45226eccd2f63"
       }
     ],
     "biggest_fill": {
-      "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
-      "usd": 519113.78657999996,
+      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+      "usd": 477033.07941,
       "side": "sell",
       "price": 0.999,
-      "market_id": "7536657",
-      "question": "Counter-Strike: Spirit vs Nemiga (BO3) - PGL Major Singapore Stage 3",
-      "link": "https://polyvictor.com/markets/7536657"
+      "market_id": "7536633",
+      "question": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
+      "link": "https://polyvictor.com/markets/7536633"
     }
   }
 }
