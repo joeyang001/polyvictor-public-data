@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-04T04:02:58.651Z",
+  "generated_at": "2026-12-04T21:58:01.465Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "1c2eaeb0-65e5-4bf3-a219-67b5fc3e76cd",
-      "ts": "2026-12-04T04:01:27+00:00",
-      "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+      "id": "e5c3ace0-97e5-4074-af0f-fe0e8c6142fc",
+      "ts": "2026-12-04T21:56:06+00:00",
+      "address": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
       "side": "buy",
-      "outcome_index": 0,
-      "outcome_label": "Yes",
-      "price": 0.17,
-      "shares": 174893.56,
-      "usd_value": 29731.9052,
-      "price_shift_pp": -3,
-      "alert_reason": "shift",
-      "market_id": "1361093",
-      "condition_id": "1361093",
-      "token_id": "5076386579073864193707459507041942107897749047382054697895954527358150359110",
-      "question": "Will Kansas City Chiefs win the 2027 NFL AFC Championship?",
-      "link": "https://polyvictor.com/markets/1361093"
+      "outcome_index": 1,
+      "outcome_label": "No",
+      "price": 0.983,
+      "shares": 351958.06,
+      "usd_value": 345974.77298,
+      "price_shift_pp": -0.09998162044395631,
+      "alert_reason": "size",
+      "market_id": "3215007",
+      "condition_id": "3215007",
+      "token_id": "8077351031134730167836761678618167504307708651130165095377248922919635337796",
+      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+      "link": "https://polyvictor.com/markets/3215007"
     }
   ]
 }
