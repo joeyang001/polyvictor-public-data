@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-05T03:34:32.249Z",
+  "generated_at": "2026-12-05T07:54:01.507Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "8a7423dd-ecde-4a27-b63f-ebded7140b08",
-      "ts": "2026-12-05T03:32:47+00:00",
-      "address": "0x1bc2900db79077f14d294dd24552020dfbe73391",
-      "side": "buy",
-      "outcome_index": 0,
-      "outcome_label": "Spurs",
-      "price": 0.84,
-      "shares": 466034.16,
-      "usd_value": 391468.6944,
-      "price_shift_pp": 6.410989517036114e-8,
-      "alert_reason": "size",
-      "market_id": "7413115",
-      "condition_id": "7413115",
-      "token_id": "55798759804166358404699052607431904626880766676245544548316889878912386909033",
-      "question": "Spurs vs. Mavericks",
-      "link": "https://polyvictor.com/markets/7413115"
+      "id": "2de3b54f-4e58-4dac-8a09-abab8b0e9fbc",
+      "ts": "2026-12-05T07:53:19+00:00",
+      "address": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+      "side": "sell",
+      "outcome_index": 1,
+      "outcome_label": "No",
+      "price": 0.8675202510388152,
+      "shares": 33078.55,
+      "usd_value": 28696.312000000005,
+      "price_shift_pp": 6.75202510388152,
+      "alert_reason": "shift",
+      "market_id": "7277633",
+      "condition_id": "7277633",
+      "token_id": "88992263674783110033541306113628839402482365889642862397594091561553917957106",
+      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.40?",
+      "link": "https://polyvictor.com/markets/7277633"
     }
   ]
 }
