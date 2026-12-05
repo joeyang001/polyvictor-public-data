@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-05T20:02:11.645Z",
+  "generated_at": "2026-12-05T20:56:02.197Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "ba13145f-7fa7-4de1-8b53-04eef3c10e9a",
-      "ts": "2026-12-05T20:00:01+00:00",
-      "address": "0x6db568e61e5e3de7d87f831431b673f38ce2e279",
+      "id": "f55faa77-8958-4c79-bbc0-2fffee97af8d",
+      "ts": "2026-12-05T20:54:14+00:00",
+      "address": "0xa2a78bb796f56b1b174b29eff72af4f0c558627b",
       "side": "buy",
-      "outcome_index": 1,
-      "outcome_label": "Miami (FL)",
-      "price": 0.4422870506239015,
-      "shares": 66133.521112,
-      "usd_value": 29250.000000000004,
-      "price_shift_pp": 5.228705062390149,
+      "outcome_index": 0,
+      "outcome_label": "Yes",
+      "price": 0.7044355369891285,
+      "shares": 58193.45,
+      "usd_value": 40993.5342,
+      "price_shift_pp": 31.02934848371494,
       "alert_reason": "shift",
-      "market_id": "7271267",
-      "condition_id": "7271267",
-      "token_id": "11675313163332615865032285999788562637848575344311065933757602191521825976494",
-      "question": "Wake Forest vs. Miami (FL)",
-      "link": "https://polyvictor.com/markets/7271267"
+      "market_id": "7401816",
+      "condition_id": "7401816",
+      "token_id": "80805847310070121614221246966778999194354873472013414754729363106228189334313",
+      "question": "Will SSC Napoli win on 2026-12-05?",
+      "link": "https://polyvictor.com/markets/7401816"
     }
   ]
 }
