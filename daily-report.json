@@ -1,71 +1,71 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T14:00:08.429Z",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T14:00:18.267Z",
   "status": "success",
   "tweet_ids": [
-    "2128851850224877842",
-    "2128851851424489941"
+    "2129214278624252368",
+    "2129214279844810816"
   ],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 103,
-    "total_volume_usd": 6180244.451576,
-    "unique_whales": 60,
-    "buy_volume_usd": 5058981.190846,
-    "sell_volume_usd": 1121263.26073,
+    "total_fills": 144,
+    "total_volume_usd": 8314351.127993999,
+    "unique_whales": 68,
+    "buy_volume_usd": 7116180.657213999,
+    "sell_volume_usd": 1198170.47078,
     "top_markets": [
       {
-        "market_id": "7166321",
-        "question": "Chiefs vs. Rams",
-        "volume_usd": 1155423.2338,
-        "fills": 17,
-        "link": "https://polyvictor.com/markets/7166321"
+        "market_id": "7396336",
+        "question": "Spread: Coventry City FC (-5.5)",
+        "volume_usd": 958464.9865890001,
+        "fills": 4,
+        "link": "https://polyvictor.com/markets/7396336"
       },
       {
-        "market_id": "7536633",
-        "question": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
-        "volume_usd": 820238.28831,
+        "market_id": "7413115",
+        "question": "Spurs vs. Mavericks",
+        "volume_usd": 819500.7837999999,
         "fills": 6,
-        "link": "https://polyvictor.com/markets/7536633"
+        "link": "https://polyvictor.com/markets/7413115"
       },
       {
-        "market_id": "7166221",
-        "question": "Jazz vs. Trail Blazers",
-        "volume_usd": 446103.39260900003,
-        "fills": 7,
-        "link": "https://polyvictor.com/markets/7166221"
+        "market_id": "7411302",
+        "question": "76ers vs. Hawks",
+        "volume_usd": 721607.42642,
+        "fills": 10,
+        "link": "https://polyvictor.com/markets/7411302"
       }
     ],
     "top_whales": [
       {
-        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-        "volume_usd": 782316.9094100001,
-        "fills": 4,
-        "link": "https://polyvictor.com/whales/0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e"
+        "address": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+        "volume_usd": 1326323.5132819999,
+        "fills": 15,
+        "link": "https://polyvictor.com/whales/0x821dab0565ebf5b327f51db06223fdcfe01acf16"
       },
       {
-        "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
-        "volume_usd": 677484.435499,
+        "address": "0x1bc2900db79077f14d294dd24552020dfbe73391",
+        "volume_usd": 668308.2021,
+        "fills": 3,
+        "link": "https://polyvictor.com/whales/0x1bc2900db79077f14d294dd24552020dfbe73391"
+      },
+      {
+        "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+        "volume_usd": 653435.4857999999,
         "fills": 7,
-        "link": "https://polyvictor.com/whales/0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
-      },
-      {
-        "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
-        "volume_usd": 412398.71,
-        "fills": 4,
-        "link": "https://polyvictor.com/whales/0x84cfffc3f16dcc353094de30d4a45226eccd2f63"
+        "link": "https://polyvictor.com/whales/0x4bff30af91642dc7d2b19a8664378fe55c45fc26"
       }
     ],
     "biggest_fill": {
-      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-      "usd": 477033.07941,
-      "side": "sell",
+      "address": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+      "usd": 499499.989011,
+      "side": "buy",
       "price": 0.999,
-      "market_id": "7536633",
-      "question": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
-      "link": "https://polyvictor.com/markets/7536633"
+      "market_id": "7396336",
+      "question": "Spread: Coventry City FC (-5.5)",
+      "link": "https://polyvictor.com/markets/7396336"
     }
   }
 }
