@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-05T17:50:06.338Z",
+  "generated_at": "2026-12-05T18:58:05.854Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "7b0195fc-d5ad-40b7-8c24-f4260221bd34",
-      "ts": "2026-12-05T17:48:31+00:00",
-      "address": "0x7786bacce0e1878924bbb943a2c73388e8739c63",
+      "id": "c50f9da2-181b-4f70-860e-5dd73935b14f",
+      "ts": "2026-12-05T18:56:14+00:00",
+      "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
       "side": "buy",
       "outcome_index": 1,
-      "outcome_label": "No",
-      "price": 0.6612560459766946,
-      "shares": 60942.18,
-      "usd_value": 40298.38498,
-      "price_shift_pp": -4.074557360689946,
-      "alert_reason": "shift",
-      "market_id": "1144471",
-      "condition_id": "1144471",
-      "token_id": "69471008782374192790909758203453762302247599306255707151301915677252063291760",
-      "question": "Will Satoshi move any Bitcoin in 2026?",
-      "link": "https://polyvictor.com/markets/1144471"
+      "outcome_label": "Ian Machado Garry",
+      "price": 0.57,
+      "shares": 447004.05,
+      "usd_value": 254792.30849999998,
+      "price_shift_pp": 8.18965451010456e-8,
+      "alert_reason": "size",
+      "market_id": "7482692",
+      "condition_id": "7482692",
+      "token_id": "52417426091206278136612719031656004741325367652081297606259652919370693734601",
+      "question": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+      "link": "https://polyvictor.com/markets/7482692"
     }
   ]
 }
