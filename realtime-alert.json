@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-05T18:58:05.854Z",
+  "generated_at": "2026-12-05T20:02:11.645Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "c50f9da2-181b-4f70-860e-5dd73935b14f",
-      "ts": "2026-12-05T18:56:14+00:00",
-      "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+      "id": "ba13145f-7fa7-4de1-8b53-04eef3c10e9a",
+      "ts": "2026-12-05T20:00:01+00:00",
+      "address": "0x6db568e61e5e3de7d87f831431b673f38ce2e279",
       "side": "buy",
       "outcome_index": 1,
-      "outcome_label": "Ian Machado Garry",
-      "price": 0.57,
-      "shares": 447004.05,
-      "usd_value": 254792.30849999998,
-      "price_shift_pp": 8.18965451010456e-8,
-      "alert_reason": "size",
-      "market_id": "7482692",
-      "condition_id": "7482692",
-      "token_id": "52417426091206278136612719031656004741325367652081297606259652919370693734601",
-      "question": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
-      "link": "https://polyvictor.com/markets/7482692"
+      "outcome_label": "Miami (FL)",
+      "price": 0.4422870506239015,
+      "shares": 66133.521112,
+      "usd_value": 29250.000000000004,
+      "price_shift_pp": 5.228705062390149,
+      "alert_reason": "shift",
+      "market_id": "7271267",
+      "condition_id": "7271267",
+      "token_id": "11675313163332615865032285999788562637848575344311065933757602191521825976494",
+      "question": "Wake Forest vs. Miami (FL)",
+      "link": "https://polyvictor.com/markets/7271267"
     }
   ]
 }
