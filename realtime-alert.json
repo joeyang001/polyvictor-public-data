@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-05T15:48:02.179Z",
+  "generated_at": "2026-12-05T17:50:06.338Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "5f8a0a27-103d-4e62-ab5f-52a854416ed7",
-      "ts": "2026-12-05T15:46:55+00:00",
-      "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
-      "side": "sell",
-      "outcome_index": 0,
-      "outcome_label": "Over",
-      "price": 0.999,
-      "shares": 375802.68,
-      "usd_value": 375426.87731999997,
-      "price_shift_pp": 0,
-      "alert_reason": "size",
-      "market_id": "7396537",
-      "condition_id": "7396537",
-      "token_id": "45398705400912238322305322650259848380836688352193144497793844826798868890703",
-      "question": "Aston Villa FC vs. Crystal Palace FC: O/U 2.5",
-      "link": "https://polyvictor.com/markets/7396537"
+      "id": "7b0195fc-d5ad-40b7-8c24-f4260221bd34",
+      "ts": "2026-12-05T17:48:31+00:00",
+      "address": "0x7786bacce0e1878924bbb943a2c73388e8739c63",
+      "side": "buy",
+      "outcome_index": 1,
+      "outcome_label": "No",
+      "price": 0.6612560459766946,
+      "shares": 60942.18,
+      "usd_value": 40298.38498,
+      "price_shift_pp": -4.074557360689946,
+      "alert_reason": "shift",
+      "market_id": "1144471",
+      "condition_id": "1144471",
+      "token_id": "69471008782374192790909758203453762302247599306255707151301915677252063291760",
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "link": "https://polyvictor.com/markets/1144471"
     }
   ]
 }
