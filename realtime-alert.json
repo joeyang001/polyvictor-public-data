@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-04T22:50:04.301Z",
+  "generated_at": "2026-12-05T03:34:32.249Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "78d7140d-3aa4-45da-a091-cffde501341f",
-      "ts": "2026-12-04T22:48:11+00:00",
-      "address": "0xb70c4f38ce25d986a9da3f3190cbae87660934ca",
-      "side": "sell",
-      "outcome_index": 1,
-      "outcome_label": "No",
-      "price": 0.1928938511364113,
-      "shares": 142472.18,
-      "usd_value": 27482.007479999993,
-      "price_shift_pp": 10.24284627140872,
-      "alert_reason": "shift",
-      "market_id": "701502",
-      "condition_id": "701502",
-      "token_id": "20326394798700413571801660749437036272627203479853632032510011746755865615562",
-      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-      "link": "https://polyvictor.com/markets/701502"
+      "id": "8a7423dd-ecde-4a27-b63f-ebded7140b08",
+      "ts": "2026-12-05T03:32:47+00:00",
+      "address": "0x1bc2900db79077f14d294dd24552020dfbe73391",
+      "side": "buy",
+      "outcome_index": 0,
+      "outcome_label": "Spurs",
+      "price": 0.84,
+      "shares": 466034.16,
+      "usd_value": 391468.6944,
+      "price_shift_pp": 6.410989517036114e-8,
+      "alert_reason": "size",
+      "market_id": "7413115",
+      "condition_id": "7413115",
+      "token_id": "55798759804166358404699052607431904626880766676245544548316889878912386909033",
+      "question": "Spurs vs. Mavericks",
+      "link": "https://polyvictor.com/markets/7413115"
     }
   ]
 }
