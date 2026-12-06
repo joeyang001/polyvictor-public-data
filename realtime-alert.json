@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-06T19:46:02.268Z",
+  "generated_at": "2026-12-06T19:52:07.004Z",
   "window_minutes": 30,
-  "count": 1,
+  "count": 2,
   "alerts": [
+    {
+      "id": "9b860444-d75e-469d-869e-da29024fc22f",
+      "ts": "2026-12-06T19:51:41+00:00",
+      "address": "0xe015b5a2a299167be835a2fd1e86f09c49e06ffd",
+      "side": "buy",
+      "outcome_index": 1,
+      "outcome_label": "Buccaneers",
+      "price": 0.87,
+      "shares": 30259.15,
+      "usd_value": 26325.4605,
+      "price_shift_pp": 3.0000000000000027,
+      "alert_reason": "shift",
+      "market_id": "7247828",
+      "condition_id": "7247828",
+      "token_id": "85848600039838890185267322958494319614565906200444113630549769110959688696495",
+      "question": "Chargers vs. Buccaneers",
+      "link": "https://polyvictor.com/markets/7247828"
+    },
     {
       "id": "c8b92fb0-5eed-4bca-9cdc-ed343aa4d741",
       "ts": "2026-12-06T19:44:43+00:00",
