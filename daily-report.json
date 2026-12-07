@@ -1,71 +1,71 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T14:00:09.517Z",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T14:00:08.068Z",
   "status": "success",
   "tweet_ids": [
-    "2129576630687277466",
-    "2129576631794647155"
+    "2129939012336927199",
+    "2129939013565817279"
   ],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 233,
-    "total_volume_usd": 11237932.129410006,
-    "unique_whales": 95,
-    "buy_volume_usd": 8813553.97753,
-    "sell_volume_usd": 2424378.15188,
+    "total_fills": 187,
+    "total_volume_usd": 9410112.72406,
+    "unique_whales": 77,
+    "buy_volume_usd": 8337507.346170001,
+    "sell_volume_usd": 1072605.3778900001,
     "top_markets": [
       {
-        "market_id": "7423684",
-        "question": "Will Real Madrid CF win on 2026-12-06?",
-        "volume_usd": 1068428.7014000001,
-        "fills": 15,
-        "link": "https://polyvictor.com/markets/7423684"
+        "market_id": "7247831",
+        "question": "Dolphins vs. Broncos",
+        "volume_usd": 1099408.1929000001,
+        "fills": 14,
+        "link": "https://polyvictor.com/markets/7247831"
       },
       {
-        "market_id": "7395803",
-        "question": "Will Manchester United FC vs. Coventry City FC end in a draw?",
-        "volume_usd": 962528.1251989999,
-        "fills": 23,
-        "link": "https://polyvictor.com/markets/7395803"
+        "market_id": "7247819",
+        "question": "Packers vs. Saints",
+        "volume_usd": 649645.27859,
+        "fills": 9,
+        "link": "https://polyvictor.com/markets/7247819"
       },
       {
-        "market_id": "7395802",
-        "question": "Will Manchester United FC win on 2026-12-05?",
-        "volume_usd": 788075.6912400001,
-        "fills": 11,
-        "link": "https://polyvictor.com/markets/7395802"
+        "market_id": "7247834",
+        "question": "Texans vs. Steelers",
+        "volume_usd": 460210.1469,
+        "fills": 7,
+        "link": "https://polyvictor.com/markets/7247834"
       }
     ],
     "top_whales": [
       {
+        "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+        "volume_usd": 849288.39,
+        "fills": 14,
+        "link": "https://polyvictor.com/whales/0x84cfffc3f16dcc353094de30d4a45226eccd2f63"
+      },
+      {
         "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
-        "volume_usd": 1098579.46916,
-        "fills": 17,
+        "volume_usd": 795634.30372,
+        "fills": 12,
         "link": "https://polyvictor.com/whales/0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
       },
       {
-        "address": "0xcdcccd0f2d86e450d973da415ad2430e5cc7935a",
-        "volume_usd": 955736.1401999999,
-        "fills": 12,
-        "link": "https://polyvictor.com/whales/0xcdcccd0f2d86e450d973da415ad2430e5cc7935a"
-      },
-      {
-        "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-        "volume_usd": 876924.7977,
-        "fills": 11,
-        "link": "https://polyvictor.com/whales/0x4bff30af91642dc7d2b19a8664378fe55c45fc26"
+        "address": "0x88a6c8e00c4752a8c70d24025fa781fa046a7e77",
+        "volume_usd": 667019.08582,
+        "fills": 10,
+        "link": "https://polyvictor.com/whales/0x88a6c8e00c4752a8c70d24025fa781fa046a7e77"
       }
     ],
     "biggest_fill": {
-      "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
-      "usd": 375426.87731999997,
-      "side": "sell",
-      "price": 0.999,
-      "market_id": "7396537",
-      "question": "Aston Villa FC vs. Crystal Palace FC: O/U 2.5",
-      "link": "https://polyvictor.com/markets/7396537"
+      "address": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
+      "usd": 239858.2251,
+      "side": "buy",
+      "price": 0.93,
+      "market_id": "7247831",
+      "question": "Dolphins vs. Broncos",
+      "link": "https://polyvictor.com/markets/7247831"
     }
   }
 }
