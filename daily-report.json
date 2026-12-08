@@ -1,71 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T14:00:08.068Z",
-  "status": "success",
-  "tweet_ids": [
-    "2129939012336927199",
-    "2129939013565817279"
-  ],
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T14:00:08.793Z",
+  "status": "failed",
+  "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 187,
-    "total_volume_usd": 9410112.72406,
-    "unique_whales": 77,
-    "buy_volume_usd": 8337507.346170001,
-    "sell_volume_usd": 1072605.3778900001,
+    "total_fills": 99,
+    "total_volume_usd": 4561452.273266998,
+    "unique_whales": 47,
+    "buy_volume_usd": 4306260.689596998,
+    "sell_volume_usd": 255191.58367000002,
     "top_markets": [
       {
-        "market_id": "7247831",
-        "question": "Dolphins vs. Broncos",
-        "volume_usd": 1099408.1929000001,
-        "fills": 14,
-        "link": "https://polyvictor.com/markets/7247831"
+        "market_id": "7280558",
+        "question": "Cowboys vs. Seahawks",
+        "volume_usd": 1009117.7045870001,
+        "fills": 13,
+        "link": "https://polyvictor.com/markets/7280558"
       },
       {
-        "market_id": "7247819",
-        "question": "Packers vs. Saints",
-        "volume_usd": 649645.27859,
-        "fills": 9,
-        "link": "https://polyvictor.com/markets/7247819"
+        "market_id": "7415551",
+        "question": "Warriors vs. Pelicans",
+        "volume_usd": 346840.8842,
+        "fills": 8,
+        "link": "https://polyvictor.com/markets/7415551"
       },
       {
-        "market_id": "7247834",
-        "question": "Texans vs. Steelers",
-        "volume_usd": 460210.1469,
-        "fills": 7,
-        "link": "https://polyvictor.com/markets/7247834"
+        "market_id": "3215008",
+        "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+        "volume_usd": 341098.11156999995,
+        "fills": 8,
+        "link": "https://polyvictor.com/markets/3215008"
       }
     ],
     "top_whales": [
       {
-        "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
-        "volume_usd": 849288.39,
-        "fills": 14,
-        "link": "https://polyvictor.com/whales/0x84cfffc3f16dcc353094de30d4a45226eccd2f63"
+        "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+        "volume_usd": 457261.9462,
+        "fills": 4,
+        "link": "https://polyvictor.com/whales/0x4bff30af91642dc7d2b19a8664378fe55c45fc26"
       },
       {
-        "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
-        "volume_usd": 795634.30372,
-        "fills": 12,
-        "link": "https://polyvictor.com/whales/0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+        "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+        "volume_usd": 410348.7012,
+        "fills": 6,
+        "link": "https://polyvictor.com/whales/0xf0318c32136c2db7fec88b84869aee6a1106c80c"
       },
       {
-        "address": "0x88a6c8e00c4752a8c70d24025fa781fa046a7e77",
-        "volume_usd": 667019.08582,
-        "fills": 10,
-        "link": "https://polyvictor.com/whales/0x88a6c8e00c4752a8c70d24025fa781fa046a7e77"
+        "address": "0x0e8d61f16a2373931ffbfc2993f046e33286dfcc",
+        "volume_usd": 252869.41766,
+        "fills": 1,
+        "link": "https://polyvictor.com/whales/0x0e8d61f16a2373931ffbfc2993f046e33286dfcc"
       }
     ],
     "biggest_fill": {
-      "address": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
-      "usd": 239858.2251,
+      "address": "0x0e8d61f16a2373931ffbfc2993f046e33286dfcc",
+      "usd": 252869.41766,
       "side": "buy",
-      "price": 0.93,
-      "market_id": "7247831",
-      "question": "Dolphins vs. Broncos",
-      "link": "https://polyvictor.com/markets/7247831"
+      "price": 0.998,
+      "market_id": "3215006",
+      "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+      "link": "https://polyvictor.com/markets/3215006"
     }
   }
 }
