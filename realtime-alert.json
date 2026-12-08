@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-08T00:18:02.868Z",
+  "generated_at": "2026-12-08T03:30:17.224Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "3687259d-a483-46c4-bc12-53f19b423b62",
-      "ts": "2026-12-08T00:16:56+00:00",
-      "address": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+      "id": "e09962aa-a84c-4003-9d9f-ccd2aa5b6c9f",
+      "ts": "2026-12-08T03:29:35+00:00",
+      "address": "0xdb595e005ce61994f85df5cb7f6ab663804f0f16",
       "side": "buy",
-      "outcome_index": 0,
-      "outcome_label": "Yes",
-      "price": 0.7044029743997783,
-      "shares": 35793.44,
-      "usd_value": 25213.0056,
-      "price_shift_pp": -3.559702560022171,
+      "outcome_index": 1,
+      "outcome_label": "No",
+      "price": 0.9978563423566633,
+      "shares": 53761.01,
+      "usd_value": 53645.764800000004,
+      "price_shift_pp": 4.885634235666336,
       "alert_reason": "shift",
-      "market_id": "7277953",
-      "condition_id": "7277953",
-      "token_id": "88344470964442679795147068044490728371704894826843424896753500206929832162805",
-      "question": "Will the average Ornn B200 rental price in March 2027 be above $7.50?",
-      "link": "https://polyvictor.com/markets/7277953"
+      "market_id": "3887657",
+      "condition_id": "3887657",
+      "token_id": "76055199600993278039747525054143117078656854016068776756268750851292264261226",
+      "question": "Will the Dallas Cowboys have more than 9.5 wins during the 2026 NFL season?",
+      "link": "https://polyvictor.com/markets/3887657"
     }
   ]
 }
