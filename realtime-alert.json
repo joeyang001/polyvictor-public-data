@@ -1,9 +1,27 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-08T19:56:01.697Z",
+  "generated_at": "2026-12-08T19:58:01.513Z",
   "window_minutes": 30,
-  "count": 3,
+  "count": 4,
   "alerts": [
+    {
+      "id": "9cad380c-4ae6-49c5-9e61-cf845e3eef36",
+      "ts": "2026-12-08T19:56:55+00:00",
+      "address": "0x0f6f76ced62a911bccef92f50faaff143854d977",
+      "side": "buy",
+      "outcome_index": 1,
+      "outcome_label": "Manchester City FC",
+      "price": 0.73,
+      "shares": 590000,
+      "usd_value": 430700,
+      "price_shift_pp": 1.0000000000000009,
+      "alert_reason": "size",
+      "market_id": "7432195",
+      "condition_id": "7432195",
+      "token_id": "31587000994317698237479548113503845923229633517908875235745669223192794789768",
+      "question": "Spread: FC Barcelona (-1.5)",
+      "link": "https://polyvictor.com/markets/7432195"
+    },
     {
       "id": "6ce754f2-e461-464b-8b16-a35400aac4eb",
       "ts": "2026-12-08T19:55:09+00:00",
