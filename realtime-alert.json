@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-08T12:53:39.787Z",
+  "generated_at": "2026-12-08T13:58:01.576Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "9ece4d40-1482-4f96-8357-bff8cb8efdaf",
-      "ts": "2026-12-08T12:48:10+00:00",
-      "address": "0x4755188644460fc8140a18ccefc1e80b6a5e4158",
+      "id": "e5bf1e52-140f-4867-9919-f2c6bd41217d",
+      "ts": "2026-12-08T13:56:06+00:00",
+      "address": "0x0e8d61f16a2373931ffbfc2993f046e33286dfcc",
       "side": "buy",
-      "outcome_index": 0,
-      "outcome_label": "Yes",
-      "price": 0.7495765322606617,
-      "shares": 48129.05,
-      "usd_value": 36076.4064,
-      "price_shift_pp": 3.57482622071138,
-      "alert_reason": "shift",
-      "market_id": "678414",
-      "condition_id": "0xc4b07998e8f9bf6b95f079d6dc0529f3c6f59698d4e168817ad5f99304de6c57",
-      "token_id": "28161183422242370392388296744035422249088647252796713903067039294971789722479",
-      "question": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
-      "link": "https://polyvictor.com/markets/678414"
+      "outcome_index": 1,
+      "outcome_label": "No",
+      "price": 0.998,
+      "shares": 253376.17,
+      "usd_value": 252869.41766,
+      "price_shift_pp": 0,
+      "alert_reason": "size",
+      "market_id": "3215006",
+      "condition_id": "3215006",
+      "token_id": "23677896678650147625251750117853328843601853501710889530409633595389256242910",
+      "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+      "link": "https://polyvictor.com/markets/3215006"
     }
   ]
 }
