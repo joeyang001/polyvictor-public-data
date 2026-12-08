@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-08T03:30:17.224Z",
+  "generated_at": "2026-12-08T12:53:39.787Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "e09962aa-a84c-4003-9d9f-ccd2aa5b6c9f",
-      "ts": "2026-12-08T03:29:35+00:00",
-      "address": "0xdb595e005ce61994f85df5cb7f6ab663804f0f16",
+      "id": "9ece4d40-1482-4f96-8357-bff8cb8efdaf",
+      "ts": "2026-12-08T12:48:10+00:00",
+      "address": "0x4755188644460fc8140a18ccefc1e80b6a5e4158",
       "side": "buy",
-      "outcome_index": 1,
-      "outcome_label": "No",
-      "price": 0.9978563423566633,
-      "shares": 53761.01,
-      "usd_value": 53645.764800000004,
-      "price_shift_pp": 4.885634235666336,
+      "outcome_index": 0,
+      "outcome_label": "Yes",
+      "price": 0.7495765322606617,
+      "shares": 48129.05,
+      "usd_value": 36076.4064,
+      "price_shift_pp": 3.57482622071138,
       "alert_reason": "shift",
-      "market_id": "3887657",
-      "condition_id": "3887657",
-      "token_id": "76055199600993278039747525054143117078656854016068776756268750851292264261226",
-      "question": "Will the Dallas Cowboys have more than 9.5 wins during the 2026 NFL season?",
-      "link": "https://polyvictor.com/markets/3887657"
+      "market_id": "678414",
+      "condition_id": "0xc4b07998e8f9bf6b95f079d6dc0529f3c6f59698d4e168817ad5f99304de6c57",
+      "token_id": "28161183422242370392388296744035422249088647252796713903067039294971789722479",
+      "question": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+      "link": "https://polyvictor.com/markets/678414"
     }
   ]
 }
