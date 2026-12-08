@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-06T23:18:02.736Z",
+  "generated_at": "2026-12-08T00:18:02.868Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "6990091d-a825-47d4-8970-60d3ad9c109d",
-      "ts": "2026-12-06T23:17:37+00:00",
-      "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+      "id": "3687259d-a483-46c4-bc12-53f19b423b62",
+      "ts": "2026-12-08T00:16:56+00:00",
+      "address": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
       "side": "buy",
       "outcome_index": 0,
-      "outcome_label": "Bills",
-      "price": 0.37,
-      "shares": 75676.85,
-      "usd_value": 28000.434500000003,
-      "price_shift_pp": 3.000001691542198,
+      "outcome_label": "Yes",
+      "price": 0.7044029743997783,
+      "shares": 35793.44,
+      "usd_value": 25213.0056,
+      "price_shift_pp": -3.559702560022171,
       "alert_reason": "shift",
-      "market_id": "7247833",
-      "condition_id": "7247833",
-      "token_id": "65731603112410404200067182090355984434065482511410095664913434866178043260015",
-      "question": "Bills vs. Patriots",
-      "link": "https://polyvictor.com/markets/7247833"
+      "market_id": "7277953",
+      "condition_id": "7277953",
+      "token_id": "88344470964442679795147068044490728371704894826843424896753500206929832162805",
+      "question": "Will the average Ornn B200 rental price in March 2027 be above $7.50?",
+      "link": "https://polyvictor.com/markets/7277953"
     }
   ]
 }
