@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-09T17:40:02.704Z",
+  "generated_at": "2026-12-09T21:16:02.017Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "e287a61d-2980-4a0e-9ee2-0f2ea12d6bc8",
-      "ts": "2026-12-09T17:38:16+00:00",
-      "address": "0xdb595e005ce61994f85df5cb7f6ab663804f0f16",
+      "id": "39a11983-d2e3-4569-9d58-b0b6b233b0bb",
+      "ts": "2026-12-09T21:15:36+00:00",
+      "address": "0x2e3fbcd62189880ce657bba24d602d9532326d1b",
       "side": "buy",
       "outcome_index": 1,
       "outcome_label": "No",
-      "price": 0.998,
-      "shares": 376503.2,
-      "usd_value": 375750.1936,
+      "price": 0.988,
+      "shares": 290000,
+      "usd_value": 286520,
       "price_shift_pp": 0,
       "alert_reason": "size",
-      "market_id": "3215006",
-      "condition_id": "3215006",
-      "token_id": "23677896678650147625251750117853328843601853501710889530409633595389256242910",
-      "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-      "link": "https://polyvictor.com/markets/3215006"
+      "market_id": "663583",
+      "condition_id": "663583",
+      "token_id": "106181075047366745139197108801635573283215248045056329679360376976893016488727",
+      "question": "Will the Iranian regime fall before 2027?",
+      "link": "https://polyvictor.com/markets/663583"
     }
   ]
 }
