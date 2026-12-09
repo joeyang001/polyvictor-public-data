@@ -1,63 +1,63 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T14:00:08.793Z",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T14:00:09.340Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
     "total_fills": 99,
-    "total_volume_usd": 4561452.273266998,
-    "unique_whales": 47,
-    "buy_volume_usd": 4306260.689596998,
-    "sell_volume_usd": 255191.58367000002,
+    "total_volume_usd": 6629809.495698,
+    "unique_whales": 53,
+    "buy_volume_usd": 6368705.263208001,
+    "sell_volume_usd": 261104.23249,
     "top_markets": [
       {
-        "market_id": "7280558",
-        "question": "Cowboys vs. Seahawks",
-        "volume_usd": 1009117.7045870001,
-        "fills": 13,
-        "link": "https://polyvictor.com/markets/7280558"
+        "market_id": "3215006",
+        "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+        "volume_usd": 940116,
+        "fills": 1,
+        "link": "https://polyvictor.com/markets/3215006"
       },
       {
-        "market_id": "7415551",
-        "question": "Warriors vs. Pelicans",
-        "volume_usd": 346840.8842,
-        "fills": 8,
-        "link": "https://polyvictor.com/markets/7415551"
+        "market_id": "7431444",
+        "question": "Will FC Barcelona win on 2026-12-08?",
+        "volume_usd": 906117.150791,
+        "fills": 10,
+        "link": "https://polyvictor.com/markets/7431444"
       },
       {
-        "market_id": "3215008",
-        "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-        "volume_usd": 341098.11156999995,
-        "fills": 8,
-        "link": "https://polyvictor.com/markets/3215008"
+        "market_id": "7431432",
+        "question": "Will FC Bayern München win on 2026-12-08?",
+        "volume_usd": 456992.776,
+        "fills": 2,
+        "link": "https://polyvictor.com/markets/7431432"
       }
     ],
     "top_whales": [
       {
-        "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-        "volume_usd": 457261.9462,
+        "address": "0x0f6f76ced62a911bccef92f50faaff143854d977",
+        "volume_usd": 1182250,
         "fills": 4,
-        "link": "https://polyvictor.com/whales/0x4bff30af91642dc7d2b19a8664378fe55c45fc26"
+        "link": "https://polyvictor.com/whales/0x0f6f76ced62a911bccef92f50faaff143854d977"
       },
       {
-        "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-        "volume_usd": 410348.7012,
-        "fills": 6,
-        "link": "https://polyvictor.com/whales/0xf0318c32136c2db7fec88b84869aee6a1106c80c"
-      },
-      {
-        "address": "0x0e8d61f16a2373931ffbfc2993f046e33286dfcc",
-        "volume_usd": 252869.41766,
+        "address": "0xf4c95b636c71243531dfc82a97565a94c106f88c",
+        "volume_usd": 940116,
         "fills": 1,
-        "link": "https://polyvictor.com/whales/0x0e8d61f16a2373931ffbfc2993f046e33286dfcc"
+        "link": "https://polyvictor.com/whales/0xf4c95b636c71243531dfc82a97565a94c106f88c"
+      },
+      {
+        "address": "0x983eedfbd75803602e4a6e6ea9aab6dc6b9c6748",
+        "volume_usd": 434635.3962000001,
+        "fills": 3,
+        "link": "https://polyvictor.com/whales/0x983eedfbd75803602e4a6e6ea9aab6dc6b9c6748"
       }
     ],
     "biggest_fill": {
-      "address": "0x0e8d61f16a2373931ffbfc2993f046e33286dfcc",
-      "usd": 252869.41766,
+      "address": "0xf4c95b636c71243531dfc82a97565a94c106f88c",
+      "usd": 940116,
       "side": "buy",
       "price": 0.998,
       "market_id": "3215006",
