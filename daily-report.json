@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T14:00:08.484Z",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T14:00:15.283Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 149,
-    "total_volume_usd": 6882236.102111,
-    "unique_whales": 79,
-    "buy_volume_usd": 5805364.453210999,
-    "sell_volume_usd": 1076871.6489,
+    "total_fills": 120,
+    "total_volume_usd": 4975695.208877998,
+    "unique_whales": 65,
+    "buy_volume_usd": 4200746.952688,
+    "sell_volume_usd": 774948.2561900001,
     "top_markets": [
       {
-        "market_id": "3215008",
-        "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-        "volume_usd": 861646.271123,
-        "fills": 24,
-        "link": "https://polyvictor.com/markets/3215008"
+        "market_id": "7415560",
+        "question": "Nuggets vs. Warriors",
+        "volume_usd": 498334.19419,
+        "fills": 9,
+        "link": "https://polyvictor.com/markets/7415560"
       },
       {
-        "market_id": "3215006",
-        "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-        "volume_usd": 751589.15251,
-        "fills": 8,
-        "link": "https://polyvictor.com/markets/3215006"
+        "market_id": "7364484",
+        "question": "Vikings vs. Patriots",
+        "volume_usd": 395714.71299999993,
+        "fills": 9,
+        "link": "https://polyvictor.com/markets/7364484"
       },
       {
-        "market_id": "7458434",
-        "question": "Will Arsenal FC win on 2026-12-09?",
-        "volume_usd": 489942.2049,
-        "fills": 6,
-        "link": "https://polyvictor.com/markets/7458434"
+        "market_id": "7415561",
+        "question": "Jazz vs. Lakers",
+        "volume_usd": 256108.43180000002,
+        "fills": 5,
+        "link": "https://polyvictor.com/markets/7415561"
       }
     ],
     "top_whales": [
       {
-        "address": "0x983eedfbd75803602e4a6e6ea9aab6dc6b9c6748",
-        "volume_usd": 637484.0024,
-        "fills": 8,
-        "link": "https://polyvictor.com/whales/0x983eedfbd75803602e4a6e6ea9aab6dc6b9c6748"
+        "address": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
+        "volume_usd": 501483.27819999994,
+        "fills": 14,
+        "link": "https://polyvictor.com/whales/0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
       },
       {
-        "address": "0x989b67c86daa5675c2a7d0ee4107d2a38f628ef3",
-        "volume_usd": 542660.2465700001,
+        "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+        "volume_usd": 376905.4844,
         "fills": 9,
-        "link": "https://polyvictor.com/whales/0x989b67c86daa5675c2a7d0ee4107d2a38f628ef3"
+        "link": "https://polyvictor.com/whales/0x4bff30af91642dc7d2b19a8664378fe55c45fc26"
       },
       {
-        "address": "0xdb595e005ce61994f85df5cb7f6ab663804f0f16",
-        "volume_usd": 506595.22759,
-        "fills": 2,
-        "link": "https://polyvictor.com/whales/0xdb595e005ce61994f85df5cb7f6ab663804f0f16"
+        "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+        "volume_usd": 340984.784,
+        "fills": 7,
+        "link": "https://polyvictor.com/whales/0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
       }
     ],
     "biggest_fill": {
-      "address": "0xdb595e005ce61994f85df5cb7f6ab663804f0f16",
-      "usd": 375750.1936,
+      "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+      "usd": 155646.73619999998,
       "side": "buy",
-      "price": 0.998,
-      "market_id": "3215006",
-      "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-      "link": "https://polyvictor.com/markets/3215006"
+      "price": 0.69,
+      "market_id": "7415561",
+      "question": "Jazz vs. Lakers",
+      "link": "https://polyvictor.com/markets/7415561"
     }
   }
 }
