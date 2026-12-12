@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T14:00:15.283Z",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T14:00:08.558Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 120,
-    "total_volume_usd": 4975695.208877998,
-    "unique_whales": 65,
-    "buy_volume_usd": 4200746.952688,
-    "sell_volume_usd": 774948.2561900001,
+    "total_fills": 58,
+    "total_volume_usd": 2325571.302263999,
+    "unique_whales": 36,
+    "buy_volume_usd": 1359690.3236739999,
+    "sell_volume_usd": 965880.9785900001,
     "top_markets": [
       {
-        "market_id": "7415560",
-        "question": "Nuggets vs. Warriors",
-        "volume_usd": 498334.19419,
-        "fills": 9,
-        "link": "https://polyvictor.com/markets/7415560"
+        "market_id": "6053357",
+        "question": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+        "volume_usd": 848722.9149,
+        "fills": 20,
+        "link": "https://polyvictor.com/markets/6053357"
       },
       {
-        "market_id": "7364484",
-        "question": "Vikings vs. Patriots",
-        "volume_usd": 395714.71299999993,
-        "fills": 9,
-        "link": "https://polyvictor.com/markets/7364484"
+        "market_id": "663583",
+        "question": "Will the Iranian regime fall before 2027?",
+        "volume_usd": 198000,
+        "fills": 6,
+        "link": "https://polyvictor.com/markets/663583"
       },
       {
-        "market_id": "7415561",
-        "question": "Jazz vs. Lakers",
-        "volume_usd": 256108.43180000002,
-        "fills": 5,
-        "link": "https://polyvictor.com/markets/7415561"
+        "market_id": "1294368",
+        "question": "Will Gold (GC) hit (HIGH) $6,000 by end of December?",
+        "volume_usd": 164277.1311,
+        "fills": 3,
+        "link": "https://polyvictor.com/markets/1294368"
       }
     ],
     "top_whales": [
       {
-        "address": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-        "volume_usd": 501483.27819999994,
-        "fills": 14,
-        "link": "https://polyvictor.com/whales/0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+        "address": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
+        "volume_usd": 347367.76438,
+        "fills": 8,
+        "link": "https://polyvictor.com/whales/0xed107a85a4585a381e48c7f7ca4144909e7dd2e5"
       },
       {
-        "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-        "volume_usd": 376905.4844,
-        "fills": 9,
-        "link": "https://polyvictor.com/whales/0x4bff30af91642dc7d2b19a8664378fe55c45fc26"
+        "address": "0x09bed1976600971fd9f9db454a9c302c7a559c32",
+        "volume_usd": 231664.25385,
+        "fills": 4,
+        "link": "https://polyvictor.com/whales/0x09bed1976600971fd9f9db454a9c302c7a559c32"
       },
       {
-        "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
-        "volume_usd": 340984.784,
-        "fills": 7,
-        "link": "https://polyvictor.com/whales/0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+        "address": "0xf66f1f8f742b301e03eed9480956373a6ef98e0c",
+        "volume_usd": 164277.1311,
+        "fills": 3,
+        "link": "https://polyvictor.com/whales/0xf66f1f8f742b301e03eed9480956373a6ef98e0c"
       }
     ],
     "biggest_fill": {
-      "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-      "usd": 155646.73619999998,
-      "side": "buy",
-      "price": 0.69,
-      "market_id": "7415561",
-      "question": "Jazz vs. Lakers",
-      "link": "https://polyvictor.com/markets/7415561"
+      "address": "0x13c2308d73e6559dd2f8e0fef78ed816b4c250e5",
+      "usd": 122338.58895,
+      "side": "sell",
+      "price": 0.999,
+      "market_id": "6053357",
+      "question": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+      "link": "https://polyvictor.com/markets/6053357"
     }
   }
 }
