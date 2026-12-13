@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-13T03:44:02.186Z",
+  "generated_at": "2026-12-13T17:18:03.267Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "15d1ed65-30b1-44b6-a69e-8a1b2137bed8",
-      "ts": "2026-12-13T03:43:11+00:00",
-      "address": "0xb320a88b354b77e5d6e26580b82105c976141acb",
-      "side": "sell",
+      "id": "20b04272-e5ef-445a-bfac-e82215c190cd",
+      "ts": "2026-12-13T17:16:26+00:00",
+      "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+      "side": "buy",
       "outcome_index": 0,
-      "outcome_label": "Warriors",
-      "price": 0.999,
-      "shares": 291097.25,
-      "usd_value": 290806.15275,
-      "price_shift_pp": 0,
+      "outcome_label": "Broncos",
+      "price": 0.62,
+      "shares": 497082.13,
+      "usd_value": 308190.9206,
+      "price_shift_pp": 0.000010539998207548251,
       "alert_reason": "size",
-      "market_id": "7412618",
-      "condition_id": "7412618",
-      "token_id": "76884180553921979832754379333906551573801312910456967360099950096721767356838",
-      "question": "Warriors vs. Cavaliers",
-      "link": "https://polyvictor.com/markets/7412618"
+      "market_id": "7442364",
+      "condition_id": "7442364",
+      "token_id": "93436696515272320654984018264091485076585644037222887776912195910313671953648",
+      "question": "Broncos vs. Jets",
+      "link": "https://polyvictor.com/markets/7442364"
     }
   ]
 }
