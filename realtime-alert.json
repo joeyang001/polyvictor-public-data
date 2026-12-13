@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-13T17:18:03.267Z",
+  "generated_at": "2026-12-13T20:18:03.066Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "20b04272-e5ef-445a-bfac-e82215c190cd",
-      "ts": "2026-12-13T17:16:26+00:00",
-      "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+      "id": "3b836a5d-33cf-4d4e-a176-8f4aba2b7171",
+      "ts": "2026-12-13T20:16:26+00:00",
+      "address": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
       "side": "buy",
-      "outcome_index": 0,
-      "outcome_label": "Broncos",
-      "price": 0.62,
-      "shares": 497082.13,
-      "usd_value": 308190.9206,
-      "price_shift_pp": 0.000010539998207548251,
-      "alert_reason": "size",
-      "market_id": "7442364",
-      "condition_id": "7442364",
-      "token_id": "93436696515272320654984018264091485076585644037222887776912195910313671953648",
-      "question": "Broncos vs. Jets",
-      "link": "https://polyvictor.com/markets/7442364"
+      "outcome_index": 1,
+      "outcome_label": "Chiefs",
+      "price": 0.7,
+      "shares": 48613.65,
+      "usd_value": 34029.555,
+      "price_shift_pp": 18.000000622754474,
+      "alert_reason": "shift",
+      "market_id": "7509164",
+      "condition_id": "7509164",
+      "token_id": "74558449784679316032015853116756152978012057373621548542917463812396583594467",
+      "question": "Spread: Bengals (-3.5)",
+      "link": "https://polyvictor.com/markets/7509164"
     }
   ]
 }
