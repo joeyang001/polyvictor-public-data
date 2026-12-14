@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-13T20:18:03.066Z",
+  "generated_at": "2026-12-14T01:22:10.160Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "3b836a5d-33cf-4d4e-a176-8f4aba2b7171",
-      "ts": "2026-12-13T20:16:26+00:00",
-      "address": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
-      "side": "buy",
+      "id": "10d00cf4-7ae8-47fb-89b8-7ae360d47eff",
+      "ts": "2026-12-14T01:20:40+00:00",
+      "address": "0xb320a88b354b77e5d6e26580b82105c976141acb",
+      "side": "sell",
       "outcome_index": 1,
-      "outcome_label": "Chiefs",
-      "price": 0.7,
-      "shares": 48613.65,
-      "usd_value": 34029.555,
-      "price_shift_pp": 18.000000622754474,
-      "alert_reason": "shift",
-      "market_id": "7509164",
-      "condition_id": "7509164",
-      "token_id": "74558449784679316032015853116756152978012057373621548542917463812396583594467",
-      "question": "Spread: Bengals (-3.5)",
-      "link": "https://polyvictor.com/markets/7509164"
+      "outcome_label": "Bulls",
+      "price": 0.999,
+      "shares": 448327.07,
+      "usd_value": 447878.74293,
+      "price_shift_pp": 0,
+      "alert_reason": "size",
+      "market_id": "7442266",
+      "condition_id": "7442266",
+      "token_id": "33314508610931151485183494705143993201849093026264108992264929180677505028016",
+      "question": "Rockets vs. Bulls",
+      "link": "https://polyvictor.com/markets/7442266"
     }
   ]
 }
