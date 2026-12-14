@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T14:00:08.756Z",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T14:00:09.342Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 107,
-    "total_volume_usd": 4454107.154421001,
-    "unique_whales": 47,
-    "buy_volume_usd": 3745607.1473410004,
-    "sell_volume_usd": 708500.0070800001,
+    "total_fills": 165,
+    "total_volume_usd": 8772659.306225002,
+    "unique_whales": 52,
+    "buy_volume_usd": 7567487.941595003,
+    "sell_volume_usd": 1205171.36463,
     "top_markets": [
       {
-        "market_id": "7412618",
-        "question": "Warriors vs. Cavaliers",
-        "volume_usd": 614367.70615,
-        "fills": 8,
-        "link": "https://polyvictor.com/markets/7412618"
+        "market_id": "7442392",
+        "question": "Bills vs. Packers",
+        "volume_usd": 934765.484099,
+        "fills": 13,
+        "link": "https://polyvictor.com/markets/7442392"
       },
       {
-        "market_id": "7435456",
-        "question": "Navy vs. Army",
-        "volume_usd": 414921.1736999999,
+        "market_id": "7442266",
+        "question": "Rockets vs. Bulls",
+        "volume_usd": 667498.742929,
+        "fills": 3,
+        "link": "https://polyvictor.com/markets/7442266"
+      },
+      {
+        "market_id": "7442364",
+        "question": "Broncos vs. Jets",
+        "volume_usd": 629191.0744,
         "fills": 9,
-        "link": "https://polyvictor.com/markets/7435456"
-      },
-      {
-        "market_id": "7412651",
-        "question": "Hawks vs. Trail Blazers",
-        "volume_usd": 317992.4034,
-        "fills": 6,
-        "link": "https://polyvictor.com/markets/7412651"
+        "link": "https://polyvictor.com/markets/7442364"
       }
     ],
     "top_whales": [
       {
+        "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+        "volume_usd": 1049407.8401000001,
+        "fills": 16,
+        "link": "https://polyvictor.com/whales/0xf0318c32136c2db7fec88b84869aee6a1106c80c"
+      },
+      {
         "address": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-        "volume_usd": 672737.9057,
-        "fills": 20,
+        "volume_usd": 980293.4644,
+        "fills": 18,
         "link": "https://polyvictor.com/whales/0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
       },
       {
         "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-        "volume_usd": 397979.4373,
-        "fills": 8,
+        "volume_usd": 934555.247317,
+        "fills": 11,
         "link": "https://polyvictor.com/whales/0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e"
-      },
-      {
-        "address": "0xb320a88b354b77e5d6e26580b82105c976141acb",
-        "volume_usd": 353263.89355000004,
-        "fills": 3,
-        "link": "https://polyvictor.com/whales/0xb320a88b354b77e5d6e26580b82105c976141acb"
       }
     ],
     "biggest_fill": {
       "address": "0xb320a88b354b77e5d6e26580b82105c976141acb",
-      "usd": 290806.15275,
+      "usd": 447878.74293,
       "side": "sell",
       "price": 0.999,
-      "market_id": "7412618",
-      "question": "Warriors vs. Cavaliers",
-      "link": "https://polyvictor.com/markets/7412618"
+      "market_id": "7442266",
+      "question": "Rockets vs. Bulls",
+      "link": "https://polyvictor.com/markets/7442266"
     }
   }
 }
