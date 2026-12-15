@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-14T01:22:10.160Z",
+  "generated_at": "2026-12-15T00:58:03.275Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "10d00cf4-7ae8-47fb-89b8-7ae360d47eff",
-      "ts": "2026-12-14T01:20:40+00:00",
-      "address": "0xb320a88b354b77e5d6e26580b82105c976141acb",
-      "side": "sell",
+      "id": "71e43cec-e059-4f14-8c36-6a4d3ddc306f",
+      "ts": "2026-12-15T00:57:17+00:00",
+      "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+      "side": "buy",
       "outcome_index": 1,
-      "outcome_label": "Bulls",
-      "price": 0.999,
-      "shares": 448327.07,
-      "usd_value": 447878.74293,
-      "price_shift_pp": 0,
+      "outcome_label": "Under",
+      "price": 0.4699999999998709,
+      "shares": 542228.298081,
+      "usd_value": 254847.300098,
+      "price_shift_pp": 1.5253395213576937e-7,
       "alert_reason": "size",
-      "market_id": "7442266",
-      "condition_id": "7442266",
-      "token_id": "33314508610931151485183494705143993201849093026264108992264929180677505028016",
-      "question": "Rockets vs. Bulls",
-      "link": "https://polyvictor.com/markets/7442266"
+      "market_id": "7509983",
+      "condition_id": "7509983",
+      "token_id": "94011568500701409481683004163401106548627060779254444684155988411455826647840",
+      "question": "Steelers vs. Jaguars: O/U 36.5",
+      "link": "https://polyvictor.com/markets/7509983"
     }
   ]
 }
