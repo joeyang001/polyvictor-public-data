@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-15T00:58:03.275Z",
+  "generated_at": "2026-12-15T02:58:02.480Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "71e43cec-e059-4f14-8c36-6a4d3ddc306f",
-      "ts": "2026-12-15T00:57:17+00:00",
-      "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+      "id": "e91a534b-028a-446d-9342-c5bbbafed818",
+      "ts": "2026-12-15T02:56:18+00:00",
+      "address": "0x132f78734e5fecba945c24d5c49cd84d8c0f453b",
       "side": "buy",
-      "outcome_index": 1,
-      "outcome_label": "Under",
-      "price": 0.4699999999998709,
-      "shares": 542228.298081,
-      "usd_value": 254847.300098,
-      "price_shift_pp": 1.5253395213576937e-7,
-      "alert_reason": "size",
-      "market_id": "7509983",
-      "condition_id": "7509983",
-      "token_id": "94011568500701409481683004163401106548627060779254444684155988411455826647840",
-      "question": "Steelers vs. Jaguars: O/U 36.5",
-      "link": "https://polyvictor.com/markets/7509983"
+      "outcome_index": 0,
+      "outcome_label": "Jaguars",
+      "price": 0.7799999999963135,
+      "shares": 37976.602563,
+      "usd_value": 29621.749999,
+      "price_shift_pp": 20.999999999631356,
+      "alert_reason": "shift",
+      "market_id": "7509828",
+      "condition_id": "7509828",
+      "token_id": "99037582480221267290958421819958935398380804413101154818639296481880877761849",
+      "question": "Spread: Jaguars (-5.5)",
+      "link": "https://polyvictor.com/markets/7509828"
     }
   ]
 }
