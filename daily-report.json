@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T14:00:09.160Z",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T14:00:05.450Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 88,
-    "total_volume_usd": 4499128.883309999,
-    "unique_whales": 42,
-    "buy_volume_usd": 4146930.5252699982,
-    "sell_volume_usd": 352198.35804,
+    "total_fills": 60,
+    "total_volume_usd": 2974264.1610129992,
+    "unique_whales": 27,
+    "buy_volume_usd": 2551252.8254230004,
+    "sell_volume_usd": 423011.33559000003,
     "top_markets": [
       {
-        "market_id": "7509983",
-        "question": "Steelers vs. Jaguars: O/U 36.5",
-        "volume_usd": 596142.561093,
-        "fills": 5,
-        "link": "https://polyvictor.com/markets/7509983"
+        "market_id": "7495618",
+        "question": "Spurs vs. Cavaliers",
+        "volume_usd": 1391302.160608,
+        "fills": 25,
+        "link": "https://polyvictor.com/markets/7495618"
       },
       {
-        "market_id": "7469766",
-        "question": "Steelers vs. Jaguars",
-        "volume_usd": 286499.309409,
-        "fills": 7,
-        "link": "https://polyvictor.com/markets/7469766"
+        "market_id": "7495620",
+        "question": "Nuggets vs. Trail Blazers",
+        "volume_usd": 606502.634936,
+        "fills": 10,
+        "link": "https://polyvictor.com/markets/7495620"
       },
       {
-        "market_id": "7469690",
-        "question": "Warriors vs. Grizzlies",
-        "volume_usd": 284100.80272700003,
-        "fills": 6,
-        "link": "https://polyvictor.com/markets/7469690"
+        "market_id": "663583",
+        "question": "Will the Iranian regime fall before 2027?",
+        "volume_usd": 83187.86,
+        "fills": 1,
+        "link": "https://polyvictor.com/markets/663583"
       }
     ],
     "top_whales": [
       {
-        "address": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-        "volume_usd": 574310.645197,
-        "fills": 10,
-        "link": "https://polyvictor.com/whales/0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+        "volume_usd": 860597.194602,
+        "fills": 12,
+        "link": "https://polyvictor.com/whales/0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e"
       },
       {
-        "address": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
-        "volume_usd": 398360.06961999997,
-        "fills": 6,
-        "link": "https://polyvictor.com/whales/0x2c335066fe58fe9237c3d3dc7b275c2a034a0563"
+        "address": "0xebfdb8164f0e0748818d6c7a9ac85a323267fd63",
+        "volume_usd": 300978.60540400003,
+        "fills": 7,
+        "link": "https://polyvictor.com/whales/0xebfdb8164f0e0748818d6c7a9ac85a323267fd63"
       },
       {
-        "address": "0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab",
-        "volume_usd": 344892.67482700007,
+        "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+        "volume_usd": 236245.226726,
         "fills": 5,
-        "link": "https://polyvictor.com/whales/0xb9ddf9b1b2298558759c23baa1d7f98562ac5dab"
+        "link": "https://polyvictor.com/whales/0x4bff30af91642dc7d2b19a8664378fe55c45fc26"
       }
     ],
     "biggest_fill": {
-      "address": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-      "usd": 254847.300098,
+      "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+      "usd": 190199.3005,
       "side": "buy",
-      "price": 0.4699999999998709,
-      "market_id": "7509983",
-      "question": "Steelers vs. Jaguars: O/U 36.5",
-      "link": "https://polyvictor.com/markets/7509983"
+      "price": 0.4803450407891972,
+      "market_id": "7495620",
+      "question": "Nuggets vs. Trail Blazers",
+      "link": "https://polyvictor.com/markets/7495620"
     }
   }
 }
