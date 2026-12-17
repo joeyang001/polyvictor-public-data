@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-17T02:34:02.362Z",
+  "generated_at": "2026-12-17T04:02:04.037Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "2ecb4b5d-c6d9-44a1-b619-205dd7a5c404",
-      "ts": "2026-12-17T02:32:32+00:00",
+      "id": "fc497da4-3b11-475e-bd73-13d78e75dd04",
+      "ts": "2026-12-17T04:00:00+00:00",
       "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
       "side": "buy",
       "outcome_index": 0,
-      "outcome_label": "Heat",
-      "price": 0.4275099048349224,
-      "shares": 80080.282379,
-      "usd_value": 34235.113899,
-      "price_shift_pp": -3.57923090601005,
-      "alert_reason": "shift",
-      "market_id": "7526269",
-      "condition_id": "7526269",
-      "token_id": "14076448312949743306210047283312247944681373496720428209424257093614107945952",
-      "question": "Heat vs. Grizzlies",
-      "link": "https://polyvictor.com/markets/7526269"
+      "outcome_label": "Lakers",
+      "price": 0.7699732402053803,
+      "shares": 326680.391021,
+      "usd_value": 251535.15918599998,
+      "price_shift_pp": 0.9973240209618872,
+      "alert_reason": "size",
+      "market_id": "7526284",
+      "condition_id": "7526284",
+      "token_id": "75107358609191639477923875122890478286531864751321758741473398485861170845289",
+      "question": "Lakers vs. Timberwolves",
+      "link": "https://polyvictor.com/markets/7526284"
     }
   ]
 }
