@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-16T04:34:01.363Z",
+  "generated_at": "2026-12-17T00:22:04.362Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "4ff8aa41-bbe8-48d5-9e13-a9cb98dc5183",
-      "ts": "2026-12-16T04:32:38+00:00",
-      "address": "0xebfdb8164f0e0748818d6c7a9ac85a323267fd63",
+      "id": "794524b5-7c14-4a19-a2c0-7c99b4a58e3b",
+      "ts": "2026-12-17T00:21:49+00:00",
+      "address": "0x983eedfbd75803602e4a6e6ea9aab6dc6b9c6748",
       "side": "buy",
-      "outcome_index": 1,
-      "outcome_label": "Trail Blazers",
-      "price": 0.5951790611703469,
-      "shares": 78725.89,
-      "usd_value": 46856.0013,
-      "price_shift_pp": 3.517906117034686,
-      "alert_reason": "shift",
-      "market_id": "7495620",
-      "condition_id": "7495620",
-      "token_id": "72420773589657708176131664277664398829069826981063618767241788325833355971589",
-      "question": "Nuggets vs. Trail Blazers",
-      "link": "https://polyvictor.com/markets/7495620"
+      "outcome_index": 0,
+      "outcome_label": "Heat",
+      "price": 0.5399999999991341,
+      "shares": 531231.999999,
+      "usd_value": 286865.27999899996,
+      "price_shift_pp": 1.541991201392534e-7,
+      "alert_reason": "size",
+      "market_id": "7526269",
+      "condition_id": "7526269",
+      "token_id": "14076448312949743306210047283312247944681373496720428209424257093614107945952",
+      "question": "Heat vs. Grizzlies",
+      "link": "https://polyvictor.com/markets/7526269"
     }
   ]
 }
