@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T14:00:10.371Z",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:00:17.153Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 122,
-    "total_volume_usd": 6238954.007682998,
-    "unique_whales": 40,
-    "buy_volume_usd": 5882416.894075999,
-    "sell_volume_usd": 356537.113607,
+    "total_fills": 14,
+    "total_volume_usd": 547227.505599,
+    "unique_whales": 12,
+    "buy_volume_usd": 273821.379039,
+    "sell_volume_usd": 273406.12656,
     "top_markets": [
       {
-        "market_id": "7526284",
-        "question": "Lakers vs. Timberwolves",
-        "volume_usd": 1391511.0165030002,
-        "fills": 18,
-        "link": "https://polyvictor.com/markets/7526284"
+        "market_id": "3215013",
+        "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+        "volume_usd": 199789.38,
+        "fills": 5,
+        "link": "https://polyvictor.com/markets/3215013"
       },
       {
-        "market_id": "7526269",
-        "question": "Heat vs. Grizzlies",
-        "volume_usd": 881501.1093619999,
-        "fills": 15,
-        "link": "https://polyvictor.com/markets/7526269"
+        "market_id": "665374",
+        "question": "Will the U.S. invade Iran before 2027?",
+        "volume_usd": 81907.32152900001,
+        "fills": 1,
+        "link": "https://polyvictor.com/markets/665374"
       },
       {
-        "market_id": "7526226",
-        "question": "Clippers vs. Hornets",
-        "volume_usd": 705384.1590459999,
-        "fills": 15,
-        "link": "https://polyvictor.com/markets/7526226"
+        "market_id": "5426238",
+        "question": "Will Crude Oil reach a new all-time high by March 31, 2027?",
+        "volume_usd": 64157.81139999999,
+        "fills": 2,
+        "link": "https://polyvictor.com/markets/5426238"
       }
     ],
     "top_whales": [
       {
-        "address": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-        "volume_usd": 1174508.2600860002,
-        "fills": 18,
-        "link": "https://polyvictor.com/whales/0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e"
+        "address": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+        "volume_usd": 81907.32152900001,
+        "fills": 1,
+        "link": "https://polyvictor.com/whales/0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804"
       },
       {
-        "address": "0x983eedfbd75803602e4a6e6ea9aab6dc6b9c6748",
-        "volume_usd": 1096002.4760669998,
-        "fills": 19,
-        "link": "https://polyvictor.com/whales/0x983eedfbd75803602e4a6e6ea9aab6dc6b9c6748"
+        "address": "0x3a8aa345d5db7ec5138298c8c4f4540259be7699",
+        "volume_usd": 73143,
+        "fills": 2,
+        "link": "https://polyvictor.com/whales/0x3a8aa345d5db7ec5138298c8c4f4540259be7699"
       },
       {
-        "address": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-        "volume_usd": 741385.607647,
-        "fills": 15,
-        "link": "https://polyvictor.com/whales/0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+        "address": "0x7cf93583951552553bc0d243a8582a3410ed2798",
+        "volume_usd": 66400,
+        "fills": 2,
+        "link": "https://polyvictor.com/whales/0x7cf93583951552553bc0d243a8582a3410ed2798"
       }
     ],
     "biggest_fill": {
-      "address": "0x983eedfbd75803602e4a6e6ea9aab6dc6b9c6748",
-      "usd": 286865.27999899996,
+      "address": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+      "usd": 81907.32152900001,
       "side": "buy",
-      "price": 0.5399999999991341,
-      "market_id": "7526269",
-      "question": "Heat vs. Grizzlies",
-      "link": "https://polyvictor.com/markets/7526269"
+      "price": 0.9849831937273066,
+      "market_id": "665374",
+      "question": "Will the U.S. invade Iran before 2027?",
+      "link": "https://polyvictor.com/markets/665374"
     }
   }
 }
