@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T14:00:17.153Z",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T14:00:12.192Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 14,
-    "total_volume_usd": 547227.505599,
-    "unique_whales": 12,
-    "buy_volume_usd": 273821.379039,
-    "sell_volume_usd": 273406.12656,
+    "total_fills": 16,
+    "total_volume_usd": 724283.559484,
+    "unique_whales": 10,
+    "buy_volume_usd": 304875.963924,
+    "sell_volume_usd": 419407.59556,
     "top_markets": [
       {
         "market_id": "3215013",
         "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_usd": 199789.38,
-        "fills": 5,
+        "volume_usd": 268960,
+        "fills": 2,
         "link": "https://polyvictor.com/markets/3215013"
       },
       {
-        "market_id": "665374",
-        "question": "Will the U.S. invade Iran before 2027?",
-        "volume_usd": 81907.32152900001,
+        "market_id": "1345531",
+        "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
+        "volume_usd": 89492.243748,
         "fills": 1,
-        "link": "https://polyvictor.com/markets/665374"
+        "link": "https://polyvictor.com/markets/1345531"
       },
       {
-        "market_id": "5426238",
-        "question": "Will Crude Oil reach a new all-time high by March 31, 2027?",
-        "volume_usd": 64157.81139999999,
+        "market_id": "666861",
+        "question": "Trump out as President before 2027?",
+        "volume_usd": 66839.45895,
         "fills": 2,
-        "link": "https://polyvictor.com/markets/5426238"
+        "link": "https://polyvictor.com/markets/666861"
       }
     ],
     "top_whales": [
       {
-        "address": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
-        "volume_usd": 81907.32152900001,
+        "address": "0xe033e9d4a0e8b30c417f3f7abcb029bc695940a5",
+        "volume_usd": 232060,
         "fills": 1,
-        "link": "https://polyvictor.com/whales/0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804"
+        "link": "https://polyvictor.com/whales/0xe033e9d4a0e8b30c417f3f7abcb029bc695940a5"
       },
       {
-        "address": "0x3a8aa345d5db7ec5138298c8c4f4540259be7699",
-        "volume_usd": 73143,
-        "fills": 2,
-        "link": "https://polyvictor.com/whales/0x3a8aa345d5db7ec5138298c8c4f4540259be7699"
+        "address": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
+        "volume_usd": 229274.374159,
+        "fills": 6,
+        "link": "https://polyvictor.com/whales/0xed107a85a4585a381e48c7f7ca4144909e7dd2e5"
       },
       {
-        "address": "0x7cf93583951552553bc0d243a8582a3410ed2798",
-        "volume_usd": 66400,
+        "address": "0x380c158fee157173e2e1abacd3b68f15e707951c",
+        "volume_usd": 66645.74691,
         "fills": 2,
-        "link": "https://polyvictor.com/whales/0x7cf93583951552553bc0d243a8582a3410ed2798"
+        "link": "https://polyvictor.com/whales/0x380c158fee157173e2e1abacd3b68f15e707951c"
       }
     ],
     "biggest_fill": {
-      "address": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
-      "usd": 81907.32152900001,
-      "side": "buy",
-      "price": 0.9849831937273066,
-      "market_id": "665374",
-      "question": "Will the U.S. invade Iran before 2027?",
-      "link": "https://polyvictor.com/markets/665374"
+      "address": "0xe033e9d4a0e8b30c417f3f7abcb029bc695940a5",
+      "usd": 232060,
+      "side": "sell",
+      "price": 0.82,
+      "market_id": "3215013",
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "link": "https://polyvictor.com/markets/3215013"
     }
   }
 }
