@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T14:00:12.192Z",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T14:00:05.794Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 16,
-    "total_volume_usd": 724283.559484,
+    "total_fills": 10,
+    "total_volume_usd": 323129.02233199996,
     "unique_whales": 10,
-    "buy_volume_usd": 304875.963924,
-    "sell_volume_usd": 419407.59556,
+    "buy_volume_usd": 231136.37487200001,
+    "sell_volume_usd": 91992.64746000001,
     "top_markets": [
       {
-        "market_id": "3215013",
-        "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_usd": 268960,
+        "market_id": "5194535",
+        "question": "Will the Iranian regime fall before 2028?",
+        "volume_usd": 80963.188551,
         "fills": 2,
-        "link": "https://polyvictor.com/markets/3215013"
+        "link": "https://polyvictor.com/markets/5194535"
       },
       {
-        "market_id": "1345531",
-        "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
-        "volume_usd": 89492.243748,
+        "market_id": "7704667",
+        "question": "Will Bitcoin reach $75,000 by December 31, 2026?",
+        "volume_usd": 39999.999974,
         "fills": 1,
-        "link": "https://polyvictor.com/markets/1345531"
+        "link": "https://polyvictor.com/markets/7704667"
       },
       {
-        "market_id": "666861",
-        "question": "Trump out as President before 2027?",
-        "volume_usd": 66839.45895,
-        "fills": 2,
-        "link": "https://polyvictor.com/markets/666861"
+        "market_id": "2772252",
+        "question": "Will Loki die in Avengers: Doomsday?",
+        "volume_usd": 39052.91799,
+        "fills": 1,
+        "link": "https://polyvictor.com/markets/2772252"
       }
     ],
     "top_whales": [
       {
-        "address": "0xe033e9d4a0e8b30c417f3f7abcb029bc695940a5",
-        "volume_usd": 232060,
+        "address": "0x05f6cb63d4ffdfaecd7ad8acd0765b6f6a5a25a1",
+        "volume_usd": 44939.574709,
         "fills": 1,
-        "link": "https://polyvictor.com/whales/0xe033e9d4a0e8b30c417f3f7abcb029bc695940a5"
+        "link": "https://polyvictor.com/whales/0x05f6cb63d4ffdfaecd7ad8acd0765b6f6a5a25a1"
       },
       {
-        "address": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
-        "volume_usd": 229274.374159,
-        "fills": 6,
-        "link": "https://polyvictor.com/whales/0xed107a85a4585a381e48c7f7ca4144909e7dd2e5"
+        "address": "0x1c4f729bb55675cf8cbb863f5ebc9c3074e32852",
+        "volume_usd": 39999.999974,
+        "fills": 1,
+        "link": "https://polyvictor.com/whales/0x1c4f729bb55675cf8cbb863f5ebc9c3074e32852"
       },
       {
-        "address": "0x380c158fee157173e2e1abacd3b68f15e707951c",
-        "volume_usd": 66645.74691,
-        "fills": 2,
-        "link": "https://polyvictor.com/whales/0x380c158fee157173e2e1abacd3b68f15e707951c"
+        "address": "0x0ceddde3485c8d903ff2066a60eb3c8265a08192",
+        "volume_usd": 39052.91799,
+        "fills": 1,
+        "link": "https://polyvictor.com/whales/0x0ceddde3485c8d903ff2066a60eb3c8265a08192"
       }
     ],
     "biggest_fill": {
-      "address": "0xe033e9d4a0e8b30c417f3f7abcb029bc695940a5",
-      "usd": 232060,
-      "side": "sell",
-      "price": 0.82,
-      "market_id": "3215013",
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "link": "https://polyvictor.com/markets/3215013"
+      "address": "0x05f6cb63d4ffdfaecd7ad8acd0765b6f6a5a25a1",
+      "usd": 44939.574709,
+      "side": "buy",
+      "price": 0.8099999999980173,
+      "market_id": "5194535",
+      "question": "Will the Iranian regime fall before 2028?",
+      "link": "https://polyvictor.com/markets/5194535"
     }
   }
 }
