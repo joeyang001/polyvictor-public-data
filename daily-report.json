@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T14:00:05.794Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T14:00:09.335Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 10,
-    "total_volume_usd": 323129.02233199996,
-    "unique_whales": 10,
-    "buy_volume_usd": 231136.37487200001,
-    "sell_volume_usd": 91992.64746000001,
+    "total_fills": 17,
+    "total_volume_usd": 603601.9478859999,
+    "unique_whales": 11,
+    "buy_volume_usd": 297699.50823000004,
+    "sell_volume_usd": 305902.439656,
     "top_markets": [
       {
-        "market_id": "5194535",
-        "question": "Will the Iranian regime fall before 2028?",
-        "volume_usd": 80963.188551,
+        "market_id": "1144471",
+        "question": "Will Satoshi move any Bitcoin in 2026?",
+        "volume_usd": 129023.24803399999,
+        "fills": 5,
+        "link": "https://polyvictor.com/markets/1144471"
+      },
+      {
+        "market_id": "663583",
+        "question": "Will the Iranian regime fall before 2027?",
+        "volume_usd": 87303.361821,
         "fills": 2,
-        "link": "https://polyvictor.com/markets/5194535"
+        "link": "https://polyvictor.com/markets/663583"
       },
       {
-        "market_id": "7704667",
-        "question": "Will Bitcoin reach $75,000 by December 31, 2026?",
-        "volume_usd": 39999.999974,
+        "market_id": "2176270",
+        "question": "Strait of Hormuz traffic returns to normal by December 31?",
+        "volume_usd": 83159.91311,
         "fills": 1,
-        "link": "https://polyvictor.com/markets/7704667"
-      },
-      {
-        "market_id": "2772252",
-        "question": "Will Loki die in Avengers: Doomsday?",
-        "volume_usd": 39052.91799,
-        "fills": 1,
-        "link": "https://polyvictor.com/markets/2772252"
+        "link": "https://polyvictor.com/markets/2176270"
       }
     ],
     "top_whales": [
       {
-        "address": "0x05f6cb63d4ffdfaecd7ad8acd0765b6f6a5a25a1",
-        "volume_usd": 44939.574709,
-        "fills": 1,
-        "link": "https://polyvictor.com/whales/0x05f6cb63d4ffdfaecd7ad8acd0765b6f6a5a25a1"
+        "address": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
+        "volume_usd": 160104.31756500003,
+        "fills": 5,
+        "link": "https://polyvictor.com/whales/0xed107a85a4585a381e48c7f7ca4144909e7dd2e5"
       },
       {
-        "address": "0x1c4f729bb55675cf8cbb863f5ebc9c3074e32852",
-        "volume_usd": 39999.999974,
-        "fills": 1,
-        "link": "https://polyvictor.com/whales/0x1c4f729bb55675cf8cbb863f5ebc9c3074e32852"
+        "address": "0x7f9b4b224de82852c1caab5181e533e1d573fa2e",
+        "volume_usd": 125123.48006199999,
+        "fills": 3,
+        "link": "https://polyvictor.com/whales/0x7f9b4b224de82852c1caab5181e533e1d573fa2e"
       },
       {
-        "address": "0x0ceddde3485c8d903ff2066a60eb3c8265a08192",
-        "volume_usd": 39052.91799,
+        "address": "0x1a3fb05e94caef23e28905767cd603eb574a6dea",
+        "volume_usd": 83159.91311,
         "fills": 1,
-        "link": "https://polyvictor.com/whales/0x0ceddde3485c8d903ff2066a60eb3c8265a08192"
+        "link": "https://polyvictor.com/whales/0x1a3fb05e94caef23e28905767cd603eb574a6dea"
       }
     ],
     "biggest_fill": {
-      "address": "0x05f6cb63d4ffdfaecd7ad8acd0765b6f6a5a25a1",
-      "usd": 44939.574709,
-      "side": "buy",
-      "price": 0.8099999999980173,
-      "market_id": "5194535",
-      "question": "Will the Iranian regime fall before 2028?",
-      "link": "https://polyvictor.com/markets/5194535"
+      "address": "0x1a3fb05e94caef23e28905767cd603eb574a6dea",
+      "usd": 83159.91311,
+      "side": "sell",
+      "price": 0.9960005805218684,
+      "market_id": "2176270",
+      "question": "Strait of Hormuz traffic returns to normal by December 31?",
+      "link": "https://polyvictor.com/markets/2176270"
     }
   }
 }
