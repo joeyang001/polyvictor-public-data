@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T14:00:02.906Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:00:06.775Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 12,
-    "total_volume_usd": 520944.912186,
-    "unique_whales": 11,
-    "buy_volume_usd": 313966.42753,
-    "sell_volume_usd": 206978.484656,
+    "total_fills": 13,
+    "total_volume_usd": 525290.22837,
+    "unique_whales": 10,
+    "buy_volume_usd": 326560.559779,
+    "sell_volume_usd": 198729.668591,
     "top_markets": [
       {
         "market_id": "3215013",
         "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_usd": 128999.99999499999,
-        "fills": 2,
+        "volume_usd": 158320,
+        "fills": 3,
         "link": "https://polyvictor.com/markets/3215013"
       },
       {
-        "market_id": "567621",
-        "question": "Will China invade Taiwan by end of 2026?",
-        "volume_usd": 118176.128524,
+        "market_id": "1796706",
+        "question": "Howard Lutnick out as Secretary of Commerce by December 31?",
+        "volume_usd": 62772.689189,
         "fills": 1,
-        "link": "https://polyvictor.com/markets/567621"
+        "link": "https://polyvictor.com/markets/1796706"
       },
       {
-        "market_id": "3215012",
-        "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_usd": 37959.983416999996,
+        "market_id": "1144471",
+        "question": "Will Satoshi move any Bitcoin in 2026?",
+        "volume_usd": 49350,
         "fills": 1,
-        "link": "https://polyvictor.com/markets/3215012"
+        "link": "https://polyvictor.com/markets/1144471"
       }
     ],
     "top_whales": [
       {
-        "address": "0x71edffd0d70a1da823ff07a3c6fc81457294d338",
-        "volume_usd": 128999.99999499999,
-        "fills": 2,
-        "link": "https://polyvictor.com/whales/0x71edffd0d70a1da823ff07a3c6fc81457294d338"
+        "address": "0x5cd5c8d7a17c78d7389d8b87b611aed83322ac33",
+        "volume_usd": 187253.66859,
+        "fills": 4,
+        "link": "https://polyvictor.com/whales/0x5cd5c8d7a17c78d7389d8b87b611aed83322ac33"
       },
       {
-        "address": "0x6713f27aca2217faf9f9988eb22041e1ee250d2b",
-        "volume_usd": 118176.128524,
+        "address": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
+        "volume_usd": 62772.689189,
         "fills": 1,
-        "link": "https://polyvictor.com/whales/0x6713f27aca2217faf9f9988eb22041e1ee250d2b"
+        "link": "https://polyvictor.com/whales/0xed107a85a4585a381e48c7f7ca4144909e7dd2e5"
       },
       {
-        "address": "0x55b4af6a1cff148a307cad8ad098206a028e80ea",
-        "volume_usd": 37959.983416999996,
+        "address": "0x9c2617462567859fcf5764e03b9a687ebca274bc",
+        "volume_usd": 49350,
         "fills": 1,
-        "link": "https://polyvictor.com/whales/0x55b4af6a1cff148a307cad8ad098206a028e80ea"
+        "link": "https://polyvictor.com/whales/0x9c2617462567859fcf5764e03b9a687ebca274bc"
       }
     ],
     "biggest_fill": {
-      "address": "0x6713f27aca2217faf9f9988eb22041e1ee250d2b",
-      "usd": 118176.128524,
+      "address": "0x5cd5c8d7a17c78d7389d8b87b611aed83322ac33",
+      "usd": 83520.000001,
       "side": "sell",
-      "price": 0.99444177246768,
-      "market_id": "567621",
-      "question": "Will China invade Taiwan by end of 2026?",
-      "link": "https://polyvictor.com/markets/567621"
+      "price": 0.8700000000104167,
+      "market_id": "3215013",
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "link": "https://polyvictor.com/markets/3215013"
     }
   }
 }
