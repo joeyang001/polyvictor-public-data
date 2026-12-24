@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-18T18:42:01.640Z",
+  "generated_at": "2026-12-24T07:48:01.158Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "6a4aae79-f83d-4292-b95a-09805c6afd36",
-      "ts": "2026-12-18T18:41:10+00:00",
-      "address": "0x0ceddde3485c8d903ff2066a60eb3c8265a08192",
+      "id": "0a7f771f-dfe6-4ff4-986c-c95e4d8a15f3",
+      "ts": "2026-12-24T07:46:59+00:00",
+      "address": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
       "side": "buy",
-      "outcome_index": 0,
-      "outcome_label": "Yes",
-      "price": 0.9200622239091433,
-      "shares": 32497.802016,
-      "usd_value": 29899.999995000002,
-      "price_shift_pp": 11.006222390914322,
+      "outcome_index": 1,
+      "outcome_label": "No",
+      "price": 0.869703376344086,
+      "shares": 37200,
+      "usd_value": 32352.9656,
+      "price_shift_pp": -5.029662365591403,
       "alert_reason": "shift",
-      "market_id": "2772252",
-      "condition_id": "2772252",
-      "token_id": "91568139464976867407574382549683400825531988032843181975163447227975433674372",
-      "question": "Will Loki die in Avengers: Doomsday?",
-      "link": "https://polyvictor.com/markets/2772252"
+      "market_id": "7277948",
+      "condition_id": "7277948",
+      "token_id": "11546412869246120758980826967924569527184921216749731569517707069689125228236",
+      "question": "Will the average Ornn B200 rental price in March 2027 be above $10.00?",
+      "link": "https://polyvictor.com/markets/7277948"
     }
   ]
 }
