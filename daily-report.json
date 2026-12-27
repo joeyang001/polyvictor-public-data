@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T14:00:07.357Z",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:00:05.158Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 14,
-    "total_volume_usd": 709137.633239,
-    "unique_whales": 11,
-    "buy_volume_usd": 584173.696579,
-    "sell_volume_usd": 124963.93666,
+    "total_fills": 22,
+    "total_volume_usd": 720411.441641,
+    "unique_whales": 19,
+    "buy_volume_usd": 449540.87428,
+    "sell_volume_usd": 270870.567361,
     "top_markets": [
       {
-        "market_id": "567621",
-        "question": "Will China invade Taiwan by end of 2026?",
-        "volume_usd": 230000.078,
-        "fills": 1,
-        "link": "https://polyvictor.com/markets/567621"
+        "market_id": "1107582",
+        "question": "US strike on Cuba by December 31?",
+        "volume_usd": 91029.668009,
+        "fills": 3,
+        "link": "https://polyvictor.com/markets/1107582"
       },
       {
         "market_id": "663583",
         "question": "Will the Iranian regime fall before 2027?",
-        "volume_usd": 99700,
+        "volume_usd": 85945.65719,
         "fills": 1,
         "link": "https://polyvictor.com/markets/663583"
       },
       {
         "market_id": "7687065",
         "question": "Israel x Iran ceasefire continues through December 28?",
-        "volume_usd": 75659.6,
+        "volume_usd": 79697.14,
         "fills": 2,
         "link": "https://polyvictor.com/markets/7687065"
       }
     ],
     "top_whales": [
       {
-        "address": "0x4a1a27c4af018a874e97e551410953cb29e70208",
-        "volume_usd": 230000.078,
-        "fills": 1,
-        "link": "https://polyvictor.com/whales/0x4a1a27c4af018a874e97e551410953cb29e70208"
+        "address": "0x13ad69c430bc77b60d9608d1675d538d6268efe1",
+        "volume_usd": 111380.00654999999,
+        "fills": 2,
+        "link": "https://polyvictor.com/whales/0x13ad69c430bc77b60d9608d1675d538d6268efe1"
       },
       {
-        "address": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
-        "volume_usd": 133818.86966199998,
-        "fills": 4,
-        "link": "https://polyvictor.com/whales/0xed107a85a4585a381e48c7f7ca4144909e7dd2e5"
+        "address": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+        "volume_usd": 55379.39213,
+        "fills": 2,
+        "link": "https://polyvictor.com/whales/0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804"
       },
       {
-        "address": "0x2d99e29c4f066ba32098c65e4c7454b277d94ca3",
-        "volume_usd": 99700,
-        "fills": 1,
-        "link": "https://polyvictor.com/whales/0x2d99e29c4f066ba32098c65e4c7454b277d94ca3"
+        "address": "0xab19716584931d81cd9e7763402673a64baa4876",
+        "volume_usd": 52222.80461,
+        "fills": 2,
+        "link": "https://polyvictor.com/whales/0xab19716584931d81cd9e7763402673a64baa4876"
       }
     ],
     "biggest_fill": {
-      "address": "0x4a1a27c4af018a874e97e551410953cb29e70208",
-      "usd": 230000.078,
-      "side": "buy",
-      "price": 0.998,
-      "market_id": "567621",
-      "question": "Will China invade Taiwan by end of 2026?",
-      "link": "https://polyvictor.com/markets/567621"
+      "address": "0x13ad69c430bc77b60d9608d1675d538d6268efe1",
+      "usd": 85945.65719,
+      "side": "sell",
+      "price": 0.997,
+      "market_id": "663583",
+      "question": "Will the Iranian regime fall before 2027?",
+      "link": "https://polyvictor.com/markets/663583"
     }
   }
 }
