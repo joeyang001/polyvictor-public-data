@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T14:00:05.158Z",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T14:00:04.575Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 22,
-    "total_volume_usd": 720411.441641,
-    "unique_whales": 19,
-    "buy_volume_usd": 449540.87428,
-    "sell_volume_usd": 270870.567361,
+    "total_fills": 30,
+    "total_volume_usd": 1083076.181652,
+    "unique_whales": 21,
+    "buy_volume_usd": 824980.8264909999,
+    "sell_volume_usd": 258095.35516099996,
     "top_markets": [
       {
         "market_id": "1107582",
         "question": "US strike on Cuba by December 31?",
-        "volume_usd": 91029.668009,
-        "fills": 3,
+        "volume_usd": 221157.94581799998,
+        "fills": 5,
         "link": "https://polyvictor.com/markets/1107582"
       },
       {
-        "market_id": "663583",
-        "question": "Will the Iranian regime fall before 2027?",
-        "volume_usd": 85945.65719,
-        "fills": 1,
-        "link": "https://polyvictor.com/markets/663583"
+        "market_id": "701495",
+        "question": "Will Bitcoin reach $110,000 by December 31, 2026?",
+        "volume_usd": 149850,
+        "fills": 3,
+        "link": "https://polyvictor.com/markets/701495"
       },
       {
-        "market_id": "7687065",
-        "question": "Israel x Iran ceasefire continues through December 28?",
-        "volume_usd": 79697.14,
-        "fills": 2,
-        "link": "https://polyvictor.com/markets/7687065"
+        "market_id": "701743",
+        "question": "Will Hyperliquid dip to $12 by December 31, 2026?",
+        "volume_usd": 66995.17971899999,
+        "fills": 1,
+        "link": "https://polyvictor.com/markets/701743"
       }
     ],
     "top_whales": [
       {
-        "address": "0x13ad69c430bc77b60d9608d1675d538d6268efe1",
-        "volume_usd": 111380.00654999999,
-        "fills": 2,
-        "link": "https://polyvictor.com/whales/0x13ad69c430bc77b60d9608d1675d538d6268efe1"
+        "address": "0x6765c1c000e3b99c7fffea752c561cb868f1fa0d",
+        "volume_usd": 249750,
+        "fills": 5,
+        "link": "https://polyvictor.com/whales/0x6765c1c000e3b99c7fffea752c561cb868f1fa0d"
       },
       {
-        "address": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
-        "volume_usd": 55379.39213,
+        "address": "0x989b67c86daa5675c2a7d0ee4107d2a38f628ef3",
+        "volume_usd": 118980.67721599998,
         "fills": 2,
-        "link": "https://polyvictor.com/whales/0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804"
+        "link": "https://polyvictor.com/whales/0x989b67c86daa5675c2a7d0ee4107d2a38f628ef3"
       },
       {
-        "address": "0xab19716584931d81cd9e7763402673a64baa4876",
-        "volume_usd": 52222.80461,
-        "fills": 2,
-        "link": "https://polyvictor.com/whales/0xab19716584931d81cd9e7763402673a64baa4876"
+        "address": "0x24ded84d901a743cfee095f8082b0f9f647183cb",
+        "volume_usd": 100968.30677999998,
+        "fills": 4,
+        "link": "https://polyvictor.com/whales/0x24ded84d901a743cfee095f8082b0f9f647183cb"
       }
     ],
     "biggest_fill": {
-      "address": "0x13ad69c430bc77b60d9608d1675d538d6268efe1",
-      "usd": 85945.65719,
-      "side": "sell",
-      "price": 0.997,
-      "market_id": "663583",
-      "question": "Will the Iranian regime fall before 2027?",
-      "link": "https://polyvictor.com/markets/663583"
+      "address": "0x989b67c86daa5675c2a7d0ee4107d2a38f628ef3",
+      "usd": 97213.60546899999,
+      "side": "buy",
+      "price": 0.9989999999936903,
+      "market_id": "1107582",
+      "question": "US strike on Cuba by December 31?",
+      "link": "https://polyvictor.com/markets/1107582"
     }
   }
 }
