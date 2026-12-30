@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T14:00:06.479Z",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T14:00:06.388Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 25,
-    "total_volume_usd": 961349.777386,
-    "unique_whales": 21,
-    "buy_volume_usd": 548767.479312,
-    "sell_volume_usd": 412582.29807400005,
+    "total_fills": 19,
+    "total_volume_usd": 885230.5511389999,
+    "unique_whales": 12,
+    "buy_volume_usd": 713086.36745,
+    "sell_volume_usd": 172144.183689,
     "top_markets": [
       {
-        "market_id": "701495",
-        "question": "Will Bitcoin reach $110,000 by December 31, 2026?",
-        "volume_usd": 147333.523995,
+        "market_id": "665374",
+        "question": "Will the U.S. invade Iran before 2027?",
+        "volume_usd": 267306.16926,
         "fills": 2,
-        "link": "https://polyvictor.com/markets/701495"
+        "link": "https://polyvictor.com/markets/665374"
       },
       {
         "market_id": "3215013",
         "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_usd": 136425.573882,
+        "volume_usd": 194920.14617199998,
         "fills": 3,
         "link": "https://polyvictor.com/markets/3215013"
       },
       {
-        "market_id": "701496",
-        "question": "Will Bitcoin reach $100,000 by December 31, 2026?",
-        "volume_usd": 102244.653,
-        "fills": 1,
-        "link": "https://polyvictor.com/markets/701496"
+        "market_id": "567621",
+        "question": "Will China invade Taiwan by end of 2026?",
+        "volume_usd": 107153.496534,
+        "fills": 2,
+        "link": "https://polyvictor.com/markets/567621"
       }
     ],
     "top_whales": [
       {
-        "address": "0xf4c95b636c71243531dfc82a97565a94c106f88c",
-        "volume_usd": 262115.916241,
-        "fills": 3,
-        "link": "https://polyvictor.com/whales/0xf4c95b636c71243531dfc82a97565a94c106f88c"
+        "address": "0xdc23cd56685ae581f1d0a1d42ca5e01be3ef9903",
+        "volume_usd": 267306.16926,
+        "fills": 2,
+        "link": "https://polyvictor.com/whales/0xdc23cd56685ae581f1d0a1d42ca5e01be3ef9903"
       },
       {
-        "address": "0xeee1b757ce93e076fdb4c1f4ff183dc302c53e28",
-        "volume_usd": 102270.40388599999,
+        "address": "0x3a8aa345d5db7ec5138298c8c4f4540259be7699",
+        "volume_usd": 160017.172579,
         "fills": 2,
-        "link": "https://polyvictor.com/whales/0xeee1b757ce93e076fdb4c1f4ff183dc302c53e28"
+        "link": "https://polyvictor.com/whales/0x3a8aa345d5db7ec5138298c8c4f4540259be7699"
       },
       {
         "address": "0x989b67c86daa5675c2a7d0ee4107d2a38f628ef3",
-        "volume_usd": 80025.790377,
-        "fills": 2,
+        "volume_usd": 106217.20574399999,
+        "fills": 4,
         "link": "https://polyvictor.com/whales/0x989b67c86daa5675c2a7d0ee4107d2a38f628ef3"
       }
     ],
     "biggest_fill": {
-      "address": "0xf4c95b636c71243531dfc82a97565a94c106f88c",
-      "usd": 122358.52399500001,
+      "address": "0xdc23cd56685ae581f1d0a1d42ca5e01be3ef9903",
+      "usd": 176156.67057,
       "side": "buy",
-      "price": 0.999,
-      "market_id": "701495",
-      "question": "Will Bitcoin reach $110,000 by December 31, 2026?",
-      "link": "https://polyvictor.com/markets/701495"
+      "price": 0.9979998300943427,
+      "market_id": "665374",
+      "question": "Will the U.S. invade Iran before 2027?",
+      "link": "https://polyvictor.com/markets/665374"
     }
   }
 }
