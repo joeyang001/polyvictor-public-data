@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-30T22:00:06.184Z",
+  "generated_at": "2026-12-31T08:32:01.147Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "0c676309-4612-440b-9c70-49f50fb42b55",
-      "ts": "2026-12-30T21:58:55+00:00",
-      "address": "0x989b67c86daa5675c2a7d0ee4107d2a38f628ef3",
+      "id": "7369c3eb-1abc-4426-a857-8128c3c5d272",
+      "ts": "2026-12-31T08:30:45+00:00",
+      "address": "0xc2e893e8714cb92f3a362ddd434be13112835466",
       "side": "buy",
       "outcome_index": 1,
       "outcome_label": "No",
       "price": 0.999,
-      "shares": 500000,
-      "usd_value": 499500,
+      "shares": 300643.35,
+      "usd_value": 300342.70664999995,
       "price_shift_pp": 0,
       "alert_reason": "size",
-      "market_id": "559651",
-      "condition_id": "559651",
-      "token_id": "25659310674993675562345759665114759892400026242514633218387667107987341231962",
-      "question": "Xi Jinping out before 2027?",
-      "link": "https://polyvictor.com/markets/559651"
+      "market_id": "663583",
+      "condition_id": "663583",
+      "token_id": "106181075047366745139197108801635573283215248045056329679360376976893016488727",
+      "question": "Will the Iranian regime fall before 2027?",
+      "link": "https://polyvictor.com/markets/663583"
     }
   ]
 }
