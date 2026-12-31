@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-31T08:32:01.147Z",
+  "generated_at": "2026-12-31T17:08:01.114Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "7369c3eb-1abc-4426-a857-8128c3c5d272",
-      "ts": "2026-12-31T08:30:45+00:00",
-      "address": "0xc2e893e8714cb92f3a362ddd434be13112835466",
+      "id": "3a5fbabd-e199-4460-a723-d234f1d23e7f",
+      "ts": "2026-12-31T17:07:06+00:00",
+      "address": "0x8ed2c5c8819dd363af693b77278de43ef9ff9ab8",
       "side": "buy",
       "outcome_index": 1,
       "outcome_label": "No",
       "price": 0.999,
-      "shares": 300643.35,
-      "usd_value": 300342.70664999995,
-      "price_shift_pp": 0,
+      "shares": 269000,
+      "usd_value": 268731,
+      "price_shift_pp": null,
       "alert_reason": "size",
-      "market_id": "663583",
-      "condition_id": "663583",
-      "token_id": "106181075047366745139197108801635573283215248045056329679360376976893016488727",
-      "question": "Will the Iranian regime fall before 2027?",
-      "link": "https://polyvictor.com/markets/663583"
+      "market_id": "4368235",
+      "condition_id": "4368235",
+      "token_id": "48933677384238416200964738651763145451507618692143924873317534895839645534220",
+      "question": "Will Roma finish last in UCL league phase?",
+      "link": "https://polyvictor.com/markets/4368235"
     }
   ]
 }
