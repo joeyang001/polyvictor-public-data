@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-31T17:08:01.114Z",
+  "generated_at": "2026-12-31T18:28:01.400Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "3a5fbabd-e199-4460-a723-d234f1d23e7f",
-      "ts": "2026-12-31T17:07:06+00:00",
-      "address": "0x8ed2c5c8819dd363af693b77278de43ef9ff9ab8",
+      "id": "4156e607-53f8-4494-90cc-cddf8b1d9da8",
+      "ts": "2026-12-31T18:27:39+00:00",
+      "address": "0xc4d1a863e9cc45d02ba22d3a1ae9ba7822018ce8",
       "side": "buy",
       "outcome_index": 1,
       "outcome_label": "No",
       "price": 0.999,
-      "shares": 269000,
-      "usd_value": 268731,
-      "price_shift_pp": null,
+      "shares": 311849.549,
+      "usd_value": 311537.699451,
+      "price_shift_pp": 0.10000000000000009,
       "alert_reason": "size",
-      "market_id": "4368235",
-      "condition_id": "4368235",
-      "token_id": "48933677384238416200964738651763145451507618692143924873317534895839645534220",
-      "question": "Will Roma finish last in UCL league phase?",
-      "link": "https://polyvictor.com/markets/4368235"
+      "market_id": "559651",
+      "condition_id": "559651",
+      "token_id": "25659310674993675562345759665114759892400026242514633218387667107987341231962",
+      "question": "Xi Jinping out before 2027?",
+      "link": "https://polyvictor.com/markets/559651"
     }
   ]
 }
