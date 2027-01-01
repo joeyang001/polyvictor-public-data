@@ -1,68 +1,68 @@
 {
   "schema": "polyvictor.daily-report/v1",
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T14:00:10.268Z",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T14:00:06.276Z",
   "status": "failed",
   "tweet_ids": [],
   "site": "https://polyvictor.com",
   "summary": {
     "window_hours": 24,
-    "total_fills": 38,
-    "total_volume_usd": 2767531.1119189993,
-    "unique_whales": 21,
-    "buy_volume_usd": 2403225.4962589997,
-    "sell_volume_usd": 364305.61566,
+    "total_fills": 69,
+    "total_volume_usd": 6639421.655556001,
+    "unique_whales": 42,
+    "buy_volume_usd": 5942261.753792001,
+    "sell_volume_usd": 697159.901764,
     "top_markets": [
       {
-        "market_id": "559651",
-        "question": "Xi Jinping out before 2027?",
-        "volume_usd": 737507.10465,
+        "market_id": "567621",
+        "question": "Will China invade Taiwan by end of 2026?",
+        "volume_usd": 3199765.6014280003,
+        "fills": 15,
+        "link": "https://polyvictor.com/markets/567621"
+      },
+      {
+        "market_id": "3215013",
+        "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+        "volume_usd": 398599.999992,
+        "fills": 7,
+        "link": "https://polyvictor.com/markets/3215013"
+      },
+      {
+        "market_id": "7488575",
+        "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+        "volume_usd": 366149.46543200006,
         "fills": 5,
-        "link": "https://polyvictor.com/markets/559651"
-      },
-      {
-        "market_id": "663583",
-        "question": "Will the Iranian regime fall before 2027?",
-        "volume_usd": 579311.2668499999,
-        "fills": 6,
-        "link": "https://polyvictor.com/markets/663583"
-      },
-      {
-        "market_id": "616902",
-        "question": "Will no Fed rate cuts happen in 2026?",
-        "volume_usd": 300792.90300299996,
-        "fills": 1,
-        "link": "https://polyvictor.com/markets/616902"
+        "link": "https://polyvictor.com/markets/7488575"
       }
     ],
     "top_whales": [
       {
         "address": "0x989b67c86daa5675c2a7d0ee4107d2a38f628ef3",
-        "volume_usd": 1149231.238993,
-        "fills": 7,
+        "volume_usd": 2169278.773582,
+        "fills": 5,
         "link": "https://polyvictor.com/whales/0x989b67c86daa5675c2a7d0ee4107d2a38f628ef3"
       },
       {
-        "address": "0xd1c769317bd15de7768a70d0214cf0bbcc531d2b",
-        "volume_usd": 344758.2036,
-        "fills": 7,
-        "link": "https://polyvictor.com/whales/0xd1c769317bd15de7768a70d0214cf0bbcc531d2b"
+        "address": "0x6978e2f1b483e0c43c0cc996a49ff7f81cefb5f5",
+        "volume_usd": 576624.798,
+        "fills": 2,
+        "link": "https://polyvictor.com/whales/0x6978e2f1b483e0c43c0cc996a49ff7f81cefb5f5"
       },
       {
-        "address": "0xc2e893e8714cb92f3a362ddd434be13112835466",
-        "volume_usd": 300342.70664999995,
-        "fills": 1,
-        "link": "https://polyvictor.com/whales/0xc2e893e8714cb92f3a362ddd434be13112835466"
+        "address": "0x448861155279dbf833d041b963e3ac854599e319",
+        "volume_usd": 418141.07037000003,
+        "fills": 10,
+        "link": "https://polyvictor.com/whales/0x448861155279dbf833d041b963e3ac854599e319"
       }
     ],
     "biggest_fill": {
       "address": "0x989b67c86daa5675c2a7d0ee4107d2a38f628ef3",
-      "usd": 499500,
+      "usd": 1979784.52371,
       "side": "buy",
       "price": 0.999,
-      "market_id": "559651",
-      "question": "Xi Jinping out before 2027?",
-      "link": "https://polyvictor.com/markets/559651"
+      "market_id": "567621",
+      "question": "Will China invade Taiwan by end of 2026?",
+      "link": "https://polyvictor.com/markets/567621"
     }
   }
 }
