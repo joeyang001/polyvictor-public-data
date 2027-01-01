@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2027-01-01T03:02:01.429Z",
+  "generated_at": "2027-01-01T16:04:01.233Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "d89c4dbd-234f-4ea6-9b46-2d51556e25b1",
-      "ts": "2027-01-01T03:00:32+00:00",
-      "address": "0x989b67c86daa5675c2a7d0ee4107d2a38f628ef3",
+      "id": "3207bb0f-fd08-4940-8c67-0bcf8a29dbf4",
+      "ts": "2027-01-01T16:03:08+00:00",
+      "address": "0x41e816ec8eb178804ff4b3f523d0b01c4729626b",
       "side": "buy",
       "outcome_index": 1,
       "outcome_label": "No",
-      "price": 0.999,
-      "shares": 1981766.29,
-      "usd_value": 1979784.52371,
-      "price_shift_pp": 0.10000000000000009,
-      "alert_reason": "size",
-      "market_id": "567621",
-      "condition_id": "567621",
-      "token_id": "90772332434487149264114862115632028379978765245278600275169585501290867536237",
-      "question": "Will China invade Taiwan by end of 2026?",
-      "link": "https://polyvictor.com/markets/567621"
+      "price": 0.8237111883642769,
+      "shares": 167489.72,
+      "usd_value": 137963.1563,
+      "price_shift_pp": -4.605605163572313,
+      "alert_reason": "shift",
+      "market_id": "3090817",
+      "condition_id": "3090817",
+      "token_id": "66552465440224598691451639706989865863754158785947081762251605193864519800044",
+      "question": "Will CMI declare a Millennium Prize Problem solved by December 31, 2027?",
+      "link": "https://polyvictor.com/markets/3090817"
     }
   ]
 }
