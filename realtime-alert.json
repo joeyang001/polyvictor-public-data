@@ -1,26 +1,26 @@
 {
   "schema": "polyvictor.whale-alert/v1",
-  "generated_at": "2026-12-31T18:28:01.400Z",
+  "generated_at": "2027-01-01T02:30:03.270Z",
   "window_minutes": 30,
   "count": 1,
   "alerts": [
     {
-      "id": "4156e607-53f8-4494-90cc-cddf8b1d9da8",
-      "ts": "2026-12-31T18:27:39+00:00",
-      "address": "0xc4d1a863e9cc45d02ba22d3a1ae9ba7822018ce8",
+      "id": "a4245a6e-c96e-459b-93e1-778c54c69eb4",
+      "ts": "2027-01-01T02:28:56+00:00",
+      "address": "0x6978e2f1b483e0c43c0cc996a49ff7f81cefb5f5",
       "side": "buy",
       "outcome_index": 1,
       "outcome_label": "No",
       "price": 0.999,
-      "shares": 311849.549,
-      "usd_value": 311537.699451,
-      "price_shift_pp": 0.10000000000000009,
+      "shares": 500202,
+      "usd_value": 499701.798,
+      "price_shift_pp": 0,
       "alert_reason": "size",
-      "market_id": "559651",
-      "condition_id": "559651",
-      "token_id": "25659310674993675562345759665114759892400026242514633218387667107987341231962",
-      "question": "Xi Jinping out before 2027?",
-      "link": "https://polyvictor.com/markets/559651"
+      "market_id": "567621",
+      "condition_id": "567621",
+      "token_id": "90772332434487149264114862115632028379978765245278600275169585501290867536237",
+      "question": "Will China invade Taiwan by end of 2026?",
+      "link": "https://polyvictor.com/markets/567621"
     }
   ]
 }
